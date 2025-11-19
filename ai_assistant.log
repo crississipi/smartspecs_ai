@@ -1,0 +1,1693 @@
+2025-11-10 15:24:12,049 - __main__ - INFO - Loading primary AI model...
+2025-11-10 15:24:39,201 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 15:24:40,545 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 15:24:40,545 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-10 15:32:35,762 - __main__ - INFO - Processing request: i want a pc setup under 25,000 pesos budget....
+2025-11-10 15:32:35,763 - __main__ - INFO - Parsed query: {'original_query': 'i want a pc setup under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['25', '000'], 'price_constraints': {'max_price': 25000.0}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.35}
+2025-11-10 15:32:36,178 - __main__ - INFO - Request processed in 0.42s
+2025-11-10 15:32:36,191 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 15:32:36] "POST /generate HTTP/1.1" 200 -
+2025-11-10 15:33:48,250 - __main__ - INFO - Processing request: that is not a pc components. I want recommendations for cpu, gpu, power supply, etc, that is under 2...
+2025-11-10 15:33:48,250 - __main__ - INFO - Parsed query: {'original_query': 'that is not a pc components. I want recommendations for cpu, gpu, power supply, etc, that is under 25,000 pesos', 'component_type': 'cpu', 'brand': None, 'model_keywords': ['25', '000'], 'price_constraints': {'max_price': 25000.0}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.65}
+2025-11-10 15:33:48,530 - __main__ - INFO - Request processed in 0.28s
+2025-11-10 15:33:48,530 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 15:33:48] "POST /generate HTTP/1.1" 200 -
+2025-11-10 15:34:42,961 - __main__ - INFO - Processing request: except hotspot...
+2025-11-10 15:34:42,963 - __main__ - INFO - Parsed query: {'original_query': 'except hotspot', 'component_type': None, 'brand': None, 'model_keywords': [], 'price_constraints': {}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.0}
+2025-11-10 15:34:43,783 - __main__ - INFO - Request processed in 0.82s
+2025-11-10 15:34:43,784 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 15:34:43] "POST /generate HTTP/1.1" 200 -
+2025-11-10 15:51:32,881 - __main__ - INFO - Loading primary AI model...
+2025-11-10 15:51:40,715 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 15:51:40,762 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 15:51:40,763 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-10 15:52:25,500 - __main__ - INFO - Processing request: I need a PC for gaming with 20,000 pesos budget...
+2025-11-10 15:52:25,503 - __main__ - INFO - Parsed query: {'original_query': 'I need a PC for gaming with 20,000 pesos budget', 'component_type': None, 'brand': None, 'model_keywords': ['20', '000'], 'price_constraints': {'min_price': 20000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'pc_general'}
+2025-11-10 15:52:25,503 - __main__ - INFO - Query context: pc_general, PC-related: True
+2025-11-10 15:52:25,848 - __main__ - INFO - Request processed in 0.35s
+2025-11-10 15:52:25,850 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 15:52:25] "POST /generate HTTP/1.1" 200 -
+2025-11-10 15:52:52,697 - __main__ - INFO - Processing request: I need a PC for gaming under 30,000 pesos budget...
+2025-11-10 15:52:52,698 - __main__ - INFO - Parsed query: {'original_query': 'I need a PC for gaming under 30,000 pesos budget', 'component_type': None, 'brand': None, 'model_keywords': ['30', '000'], 'price_constraints': {'min_price': 30000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'pc_general'}
+2025-11-10 15:52:52,698 - __main__ - INFO - Query context: pc_general, PC-related: True
+2025-11-10 15:52:53,045 - __main__ - INFO - Request processed in 0.35s
+2025-11-10 15:52:53,045 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 15:52:53] "POST /generate HTTP/1.1" 200 -
+2025-11-10 16:24:26,404 - __main__ - INFO - Processing request: Provide me a specs for a computer. My budget is 20,000 pesos....
+2025-11-10 16:24:26,404 - __main__ - INFO - Parsed query: {'original_query': 'Provide me a specs for a computer. My budget is 20,000 pesos.', 'component_type': None, 'brand': None, 'model_keywords': ['20', '000'], 'price_constraints': {'max_price': 20000.0}, 'intent': 'compare', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'pc_general'}
+2025-11-10 16:24:26,404 - __main__ - INFO - Query context: pc_general, PC-related: True
+2025-11-10 16:24:27,169 - __main__ - INFO - Request processed in 0.76s
+2025-11-10 16:24:27,169 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 16:24:27] "POST /generate HTTP/1.1" 200 -
+2025-11-10 16:24:48,193 - __main__ - INFO - Processing request: Provide me a specs for a complete build computer. My budget is 20,000 pesos....
+2025-11-10 16:24:48,194 - __main__ - INFO - Parsed query: {'original_query': 'Provide me a specs for a complete build computer. My budget is 20,000 pesos.', 'component_type': None, 'brand': None, 'model_keywords': ['20', '000'], 'price_constraints': {'max_price': 20000.0}, 'intent': 'compare', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build'}
+2025-11-10 16:24:48,194 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 16:24:51,050 - __main__ - INFO - Request processed in 2.86s
+2025-11-10 16:24:51,050 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 16:24:51] "POST /generate HTTP/1.1" 200 -
+2025-11-10 16:39:23,954 - __main__ - INFO - Loading primary AI model...
+2025-11-10 16:39:46,459 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 16:39:46,659 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 16:39:46,663 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-10 16:40:43,005 - __main__ - INFO - Processing request: provide a pc build for gaming under 25,000 pesos budget....
+2025-11-10 16:40:43,007 - __main__ - INFO - Parsed query: {'original_query': 'provide a pc build for gaming under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '25'], 'price_constraints': {'min_price': 25000.0}, 'intent': 'compare', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': False}
+2025-11-10 16:40:43,008 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 16:40:43,008 - __main__ - ERROR - Generation error: 'SmartQueryParser' object has no attribute 'search_in_database'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1573, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 969, in generate_smart_recommendation
+    db_results, needs_update = query_parser.search_in_database(parsed_query)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'SmartQueryParser' object has no attribute 'search_in_database'
+2025-11-10 16:40:43,012 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 16:40:43] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-10 18:08:54,337 - __main__ - INFO - Loading primary AI model...
+2025-11-10 18:09:01,709 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 18:09:01,762 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 18:09:01,764 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-10 18:09:58,144 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 25,000 pesos budget....
+2025-11-10 18:09:58,144 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['25', '000'], 'price_constraints': {'min_price': 25000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': False}
+2025-11-10 18:09:58,144 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 18:09:58,144 - __main__ - INFO - Request processed in 0.00s
+2025-11-10 18:09:58,144 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 18:09:58] "POST /generate HTTP/1.1" 200 -
+2025-11-10 18:11:00,787 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 25,000 pesos budget....
+2025-11-10 18:11:00,787 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['25', '000'], 'price_constraints': {'min_price': 25000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': False}
+2025-11-10 18:11:00,787 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 18:11:00,787 - __main__ - INFO - Request processed in 0.00s
+2025-11-10 18:11:00,787 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 18:11:00] "POST /generate HTTP/1.1" 200 -
+2025-11-10 18:44:07,324 - __main__ - INFO - Loading primary AI model...
+2025-11-10 18:44:15,902 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 18:44:16,000 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 18:44:16,001 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-10 18:45:39,792 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 25,000 pesos budget....
+2025-11-10 18:45:41,659 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '25'], 'price_constraints': {'min_price': 25000.0, 'max_price': 25000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-10 18:45:41,659 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 18:45:41,659 - __main__ - INFO - Auto-generating complete PC build based on general query with budget
+2025-11-10 18:45:44,328 - __main__ - INFO - Request processed in 4.54s
+2025-11-10 18:45:44,333 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 18:45:44] "POST /generate HTTP/1.1" 200 -
+2025-11-10 18:47:06,043 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 25,000 pesos budget....
+2025-11-10 18:47:06,169 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '25'], 'price_constraints': {'min_price': 25000.0, 'max_price': 25000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-10 18:47:06,169 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 18:47:06,169 - __main__ - INFO - Auto-generating complete PC build based on general query with budget
+2025-11-10 18:47:08,746 - __main__ - INFO - Request processed in 2.70s
+2025-11-10 18:47:08,746 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 18:47:08] "POST /generate HTTP/1.1" 200 -
+2025-11-10 18:47:48,897 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 25,000 pesos budget....
+2025-11-10 18:47:49,010 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 25,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '25'], 'price_constraints': {'min_price': 25000.0, 'max_price': 25000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-10 18:47:49,010 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 18:47:49,010 - __main__ - INFO - Auto-generating complete PC build based on general query with budget
+2025-11-10 18:47:51,579 - __main__ - INFO - Request processed in 2.68s
+2025-11-10 18:47:51,580 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 18:47:51] "POST /generate HTTP/1.1" 200 -
+2025-11-10 18:48:02,702 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 75,000 pesos budget....
+2025-11-10 18:48:02,821 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 75,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '75'], 'price_constraints': {'min_price': 75000.0, 'max_price': 75000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-10 18:48:02,822 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 18:48:02,823 - __main__ - INFO - Auto-generating complete PC build based on general query with budget
+2025-11-10 18:48:05,308 - __main__ - INFO - Request processed in 2.61s
+2025-11-10 18:48:05,308 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 18:48:05] "POST /generate HTTP/1.1" 200 -
+2025-11-10 19:14:42,668 - __main__ - INFO - Loading primary AI model...
+2025-11-10 19:14:49,917 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 19:14:49,967 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 19:14:49,968 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-10 19:15:09,704 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 19:15:09] "POST /title HTTP/1.1" 200 -
+2025-11-10 19:15:10,385 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 75,000 pesos budget....
+2025-11-10 19:15:10,570 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 75,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '75'], 'price_constraints': {'min_price': 75000.0, 'max_price': 75000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-10 19:15:10,570 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 19:15:24,052 - __main__ - INFO - Request processed in 13.67s
+2025-11-10 19:15:24,052 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 19:15:24] "POST /generate HTTP/1.1" 200 -
+2025-11-10 19:41:03,318 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 35,000 pesos budget....
+2025-11-10 19:41:03,498 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 35,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['35', '000'], 'price_constraints': {'min_price': 35000.0, 'max_price': 35000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-10 19:41:03,499 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 19:41:16,622 - __main__ - INFO - Request processed in 13.30s
+2025-11-10 19:41:16,622 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 19:41:16] "POST /generate HTTP/1.1" 200 -
+2025-11-10 20:12:27,136 - __main__ - INFO - Processing request: I want a recommendation on a pc build for gaming under 15,000 pesos budget....
+2025-11-10 20:12:27,316 - __main__ - INFO - Parsed query: {'original_query': 'I want a recommendation on a pc build for gaming under 15,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['15', '000'], 'price_constraints': {'min_price': 15000.0, 'max_price': 15000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-10 20:12:27,318 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-10 20:12:40,763 - __main__ - INFO - Request processed in 13.63s
+2025-11-10 20:12:40,765 - werkzeug - INFO - 127.0.0.1 - - [10/Nov/2025 20:12:40] "POST /generate HTTP/1.1" 200 -
+2025-11-10 20:39:02,414 - __main__ - INFO - Loading primary AI model...
+2025-11-10 20:39:10,066 - __main__ - INFO - Primary model loaded successfully!
+2025-11-10 20:39:10,106 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-10 20:39:10,106 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 00:22:52,401 - __main__ - INFO - Loading primary AI model...
+2025-11-13 00:23:18,195 - __main__ - INFO - Primary model loaded successfully!
+2025-11-13 00:23:18,494 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-13 00:23:18,495 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 00:24:00,706 - __main__ - INFO - Processing request: Suggest me a PC build for gaming under 35,000 pesos budget....
+2025-11-13 00:24:01,193 - __main__ - INFO - Parsed query: {'original_query': 'Suggest me a PC build for gaming under 35,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '35'], 'price_constraints': {'min_price': 35000.0, 'max_price': 35000.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:24:01,195 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-13 00:24:08,794 - __main__ - ERROR - Generation error: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 2769, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 2723, in generate_smart_recommendation
+    "budget_utilization": (total_price / max_budget * 100) if max_budget > 0 else 0
+                           ~~~~~~~~~~~~^~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+2025-11-13 00:24:08,800 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:24:08] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-13 00:28:39,233 - __main__ - INFO - Database connection pool created successfully
+2025-11-13 00:28:39,234 - __main__ - INFO - Loading primary AI model...
+2025-11-13 00:28:49,583 - __main__ - INFO - Primary model loaded successfully!
+2025-11-13 00:28:49,583 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-13 00:28:49,583 - __main__ - INFO - Model Status: Loaded
+2025-11-13 00:28:49,583 - __main__ - INFO - Database Status: Connected
+2025-11-13 00:28:49,583 - __main__ - INFO - Debug Mode: False
+2025-11-13 00:28:49,613 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-13 00:28:49,614 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 00:28:59,616 - __main__ - INFO - Processing request: Suggest me a PC build for gaming under 35,000 pesos budget....
+2025-11-13 00:28:59,616 - __main__ - INFO - Extracting price from: suggest me a pc build for gaming under 35,000 pesos budget.
+2025-11-13 00:28:59,617 - __main__ - INFO - Found price match: '35000' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-13 00:28:59,618 - __main__ - INFO - Using direct price: 35000.0
+2025-11-13 00:28:59,618 - __main__ - INFO - Set min_price: 35000.0
+2025-11-13 00:28:59,621 - __main__ - INFO - Found price match: '35000' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-13 00:28:59,621 - __main__ - INFO - Using direct price: 35000.0
+2025-11-13 00:28:59,622 - __main__ - INFO - Set max_price: 35000.0
+2025-11-13 00:28:59,625 - __main__ - INFO - Found price match: '35000' with pattern: (\d+(?:[,\d]*)?)\s*pesos
+2025-11-13 00:28:59,625 - __main__ - INFO - Using direct price: 35000.0
+2025-11-13 00:28:59,626 - __main__ - INFO - Set max_price: 35000.0
+2025-11-13 00:28:59,627 - __main__ - INFO - Final price constraints: {'min_price': 35000.0, 'max_price': 35000.0}
+2025-11-13 00:28:59,629 - __main__ - INFO - PARSED QUERY: {'original_query': 'Suggest me a PC build for gaming under 35,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '35'], 'price_constraints': {'min_price': 35000.0, 'max_price': 35000.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:28:59,631 - __main__ - INFO - Parsed query: {'original_query': 'Suggest me a PC build for gaming under 35,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '35'], 'price_constraints': {'min_price': 35000.0, 'max_price': 35000.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:28:59,633 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-13 00:29:06,074 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-13 00:29:06,074 - __main__ - ERROR - Generation error: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 2770, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 2724, in generate_smart_recommendation
+    "budget_utilization": (total_price / max_budget * 100) if max_budget > 0 else 0
+                           ~~~~~~~~~~~~^~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+2025-11-13 00:29:06,074 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:29:06] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-13 00:30:20,418 - __main__ - INFO - Database connection pool created successfully
+2025-11-13 00:30:20,418 - __main__ - INFO - Loading primary AI model...
+2025-11-13 00:30:27,393 - __main__ - INFO - Primary model loaded successfully!
+2025-11-13 00:30:27,393 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-13 00:30:27,393 - __main__ - INFO - Model Status: Loaded
+2025-11-13 00:30:27,409 - __main__ - INFO - Database Status: Connected
+2025-11-13 00:30:27,409 - __main__ - INFO - Debug Mode: False
+2025-11-13 00:30:27,424 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-13 00:30:27,425 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 00:30:31,773 - __main__ - INFO - Processing request: Suggest me a PC build for gaming under 35,000 pesos budget....
+2025-11-13 00:30:31,774 - __main__ - INFO - Extracting price from: suggest me a pc build for gaming under 35,000 pesos budget.
+2025-11-13 00:30:31,775 - __main__ - INFO - Found price match: '35000' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-13 00:30:31,776 - __main__ - INFO - Using direct price: 35000.0
+2025-11-13 00:30:31,776 - __main__ - INFO - Set min_price: 35000.0
+2025-11-13 00:30:31,778 - __main__ - INFO - Found price match: '35000' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-13 00:30:31,779 - __main__ - INFO - Using direct price: 35000.0
+2025-11-13 00:30:31,780 - __main__ - INFO - Set max_price: 35000.0
+2025-11-13 00:30:31,783 - __main__ - INFO - Found price match: '35000' with pattern: (\d+(?:[,\d]*)?)\s*pesos
+2025-11-13 00:30:31,784 - __main__ - INFO - Using direct price: 35000.0
+2025-11-13 00:30:31,784 - __main__ - INFO - Set max_price: 35000.0
+2025-11-13 00:30:31,785 - __main__ - INFO - Final price constraints: {'min_price': 35000.0, 'max_price': 35000.0}
+2025-11-13 00:30:31,787 - __main__ - INFO - PARSED QUERY: {'original_query': 'Suggest me a PC build for gaming under 35,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '35'], 'price_constraints': {'min_price': 35000.0, 'max_price': 35000.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:30:31,792 - __main__ - INFO - Parsed query: {'original_query': 'Suggest me a PC build for gaming under 35,000 pesos budget.', 'component_type': None, 'brand': None, 'model_keywords': ['000', '35'], 'price_constraints': {'min_price': 35000.0, 'max_price': 35000.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:30:31,792 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-13 00:30:39,024 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-13 00:30:39,046 - __main__ - INFO - Request processed in 7.27s
+2025-11-13 00:30:39,048 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:30:39] "POST /generate HTTP/1.1" 200 -
+2025-11-13 00:32:14,507 - __main__ - INFO - Processing request: Suggest me a PC build for gaming under 55,000 pesos budget. I want to have a intel core i5 processor...
+2025-11-13 00:32:14,507 - __main__ - INFO - Extracting price from: suggest me a pc build for gaming under 55,000 pesos budget. i want to have a intel core i5 processor
+2025-11-13 00:32:14,509 - __main__ - INFO - Found price match: '55000' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-13 00:32:14,509 - __main__ - INFO - Using direct price: 55000.0
+2025-11-13 00:32:14,509 - __main__ - INFO - Set min_price: 55000.0
+2025-11-13 00:32:14,510 - __main__ - INFO - Found price match: '55000' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-13 00:32:14,511 - __main__ - INFO - Using direct price: 55000.0
+2025-11-13 00:32:14,511 - __main__ - INFO - Set max_price: 55000.0
+2025-11-13 00:32:14,512 - __main__ - INFO - Found price match: '55000' with pattern: (\d+(?:[,\d]*)?)\s*pesos
+2025-11-13 00:32:14,513 - __main__ - INFO - Using direct price: 55000.0
+2025-11-13 00:32:14,513 - __main__ - INFO - Set max_price: 55000.0
+2025-11-13 00:32:14,514 - __main__ - INFO - Final price constraints: {'min_price': 55000.0, 'max_price': 55000.0}
+2025-11-13 00:32:14,515 - __main__ - INFO - PARSED QUERY: {'original_query': 'Suggest me a PC build for gaming under 55,000 pesos budget. I want to have a intel core i5 processor', 'component_type': 'cpu', 'brand': 'INTEL', 'model_keywords': ['000', '55', 'i5'], 'price_constraints': {'min_price': 55000.0, 'max_price': 55000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 1.0, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:32:14,519 - __main__ - INFO - Parsed query: {'original_query': 'Suggest me a PC build for gaming under 55,000 pesos budget. I want to have a intel core i5 processor', 'component_type': 'cpu', 'brand': 'INTEL', 'model_keywords': ['000', '55', 'i5'], 'price_constraints': {'min_price': 55000.0, 'max_price': 55000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 1.0, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-13 00:32:14,521 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-13 00:32:21,423 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-13 00:32:21,423 - __main__ - INFO - Request processed in 6.92s
+2025-11-13 00:32:21,438 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 00:32:21] "POST /generate HTTP/1.1" 200 -
+2025-11-13 10:09:03,774 - __main__ - INFO - Database connection pool created successfully
+2025-11-13 10:09:03,790 - __main__ - INFO - Loading primary AI model...
+2025-11-13 10:09:29,525 - __main__ - INFO - Primary model loaded successfully!
+2025-11-13 10:09:29,525 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-13 10:09:29,525 - __main__ - INFO - Model Status: Loaded
+2025-11-13 10:09:29,525 - __main__ - INFO - Database Status: Connected
+2025-11-13 10:09:29,525 - __main__ - INFO - Debug Mode: False
+2025-11-13 10:09:29,899 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-13 10:09:29,931 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 10:20:52,926 - __main__ - INFO - Processing request: recommend me a PC setup na kaya ang autocad...
+2025-11-13 10:20:52,927 - __main__ - INFO - Extracting price from: recommend me a pc setup na kaya ang autocad
+2025-11-13 10:20:52,931 - __main__ - INFO - Final price constraints: {}
+2025-11-13 10:20:52,931 - __main__ - INFO - PARSED QUERY: {'original_query': 'recommend me a PC setup na kaya ang autocad', 'component_type': None, 'brand': None, 'model_keywords': [], 'price_constraints': {}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.2, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': False, 'price_comparison_type': 'exact'}
+2025-11-13 10:20:52,931 - __main__ - INFO - Parsed query: {'original_query': 'recommend me a PC setup na kaya ang autocad', 'component_type': None, 'brand': None, 'model_keywords': [], 'price_constraints': {}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.2, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': False, 'price_comparison_type': 'exact'}
+2025-11-13 10:20:52,935 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-13 10:21:00,541 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-13 10:21:00,541 - __main__ - INFO - Request processed in 7.61s
+2025-11-13 10:21:00,557 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 10:21:00] "POST /generate HTTP/1.1" 200 -
+2025-11-13 11:05:17,260 - __main__ - INFO - Database connection pool created successfully
+2025-11-13 11:05:17,260 - __main__ - INFO - Loading primary AI model...
+2025-11-13 11:05:25,604 - __main__ - INFO - Primary model loaded successfully!
+2025-11-13 11:05:25,604 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-13 11:05:25,604 - __main__ - INFO - Model Status: Loaded
+2025-11-13 11:05:25,604 - __main__ - INFO - Database Status: Connected
+2025-11-13 11:05:25,604 - __main__ - INFO - Debug Mode: False
+2025-11-13 11:05:25,654 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-13 11:05:25,654 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-13 11:07:55,979 - __main__ - INFO - Processing request: magrekomenda ka ng PC setup na kaya kong makapaglaro ng dota 2 at valorant....
+2025-11-13 11:07:55,979 - __main__ - INFO - Extracting price from: magrekomenda ka ng pc setup na kaya kong makapaglaro ng dota 2 at valorant.
+2025-11-13 11:07:55,979 - __main__ - INFO - Found price match: '2' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-13 11:07:55,979 - __main__ - INFO - Using direct price: 2.0
+2025-11-13 11:07:55,979 - __main__ - INFO - Set default max_price: 2.0
+2025-11-13 11:07:55,979 - __main__ - INFO - Final price constraints: {'max_price': 2.0}
+2025-11-13 11:07:55,991 - __main__ - INFO - PARSED QUERY: {'original_query': 'magrekomenda ka ng PC setup na kaya kong makapaglaro ng dota 2 at valorant.', 'component_type': None, 'brand': None, 'model_keywords': ['2'], 'price_constraints': {'max_price': 2.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'exact'}
+2025-11-13 11:07:55,996 - __main__ - INFO - Parsed query: {'original_query': 'magrekomenda ka ng PC setup na kaya kong makapaglaro ng dota 2 at valorant.', 'component_type': None, 'brand': None, 'model_keywords': ['2'], 'price_constraints': {'max_price': 2.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'exact'}
+2025-11-13 11:07:55,998 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-13 11:07:58,009 - __main__ - INFO - Matched intent: streaming_gaming
+2025-11-13 11:07:58,009 - __main__ - INFO - Request processed in 2.03s
+2025-11-13 11:07:58,009 - werkzeug - INFO - 127.0.0.1 - - [13/Nov/2025 11:07:58] "POST /generate HTTP/1.1" 200 -
+2025-11-13 13:27:47,740 - __main__ - INFO - Database connection pool created successfully
+2025-11-13 13:27:47,740 - __main__ - INFO - Loading primary AI model...
+2025-11-13 13:27:57,124 - __main__ - INFO - Primary model loaded successfully!
+2025-11-13 13:27:57,124 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-13 13:27:57,124 - __main__ - INFO - Model Status: Loaded
+2025-11-13 13:27:57,124 - __main__ - INFO - Database Status: Connected
+2025-11-13 13:27:57,124 - __main__ - INFO - Debug Mode: False
+2025-11-13 13:27:57,404 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-13 13:27:57,420 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 10:52:58,453 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 10:52:58,483 - __main__ - INFO - Loading primary AI model...
+2025-11-14 10:53:25,514 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 10:53:25,518 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 10:53:25,518 - __main__ - INFO - Model Status: Loaded
+2025-11-14 10:53:25,519 - __main__ - INFO - Database Status: Connected
+2025-11-14 10:53:25,519 - __main__ - INFO - Debug Mode: False
+2025-11-14 10:53:26,014 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 10:53:26,015 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 11:40:11,036 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 11:40:11] "[33mPOST /title HTTP/1.1[0m" 404 -
+2025-11-14 11:40:11,585 - __main__ - INFO - Processing request: recommend a pc set that where LOL and Dota will run smoothly under 30k budget...
+2025-11-14 11:40:11,585 - __main__ - INFO - Extracting price from: recommend a pc set that where lol and dota will run smoothly under 30k budget
+2025-11-14 11:40:11,588 - __main__ - INFO - Found price match: '30' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-14 11:40:11,588 - __main__ - INFO - Using direct price: 30.0
+2025-11-14 11:40:11,588 - __main__ - INFO - Set default max_price: 30.0
+2025-11-14 11:40:11,594 - __main__ - INFO - Found price match: '30' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-14 11:40:11,594 - __main__ - INFO - Using direct price: 30.0
+2025-11-14 11:40:11,595 - __main__ - INFO - Set max_price: 30.0
+2025-11-14 11:40:11,596 - __main__ - INFO - Found price match: '30' with pattern: (\d+)k\s*(?:budget|pesos?|php)?
+2025-11-14 11:40:11,596 - __main__ - INFO - Converted 30k to 30000.0
+2025-11-14 11:40:11,597 - __main__ - INFO - Set max_price: 30000.0
+2025-11-14 11:40:11,601 - __main__ - INFO - Final price constraints: {'max_price': 30000.0}
+2025-11-14 11:40:11,603 - __main__ - INFO - PARSED QUERY: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 30k budget', 'component_type': None, 'brand': None, 'model_keywords': ['30k'], 'price_constraints': {'max_price': 30000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 11:40:11,607 - __main__ - INFO - Parsed query: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 30k budget', 'component_type': None, 'brand': None, 'model_keywords': ['30k'], 'price_constraints': {'max_price': 30000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 11:40:11,607 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-14 11:40:19,410 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-14 11:40:19,410 - __main__ - INFO - Request processed in 7.83s
+2025-11-14 11:40:19,410 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 11:40:19] "POST /generate HTTP/1.1" 200 -
+2025-11-14 11:41:25,426 - __main__ - INFO - Processing request: recommend a pc set that where LOL and Dota will run smoothly under 70k budget...
+2025-11-14 11:41:25,426 - __main__ - INFO - Extracting price from: recommend a pc set that where lol and dota will run smoothly under 70k budget
+2025-11-14 11:41:25,426 - __main__ - INFO - Found price match: '70' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-14 11:41:25,426 - __main__ - INFO - Using direct price: 70.0
+2025-11-14 11:41:25,426 - __main__ - INFO - Set default max_price: 70.0
+2025-11-14 11:41:25,426 - __main__ - INFO - Found price match: '70' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-14 11:41:25,426 - __main__ - INFO - Using direct price: 70.0
+2025-11-14 11:41:25,426 - __main__ - INFO - Set max_price: 70.0
+2025-11-14 11:41:25,426 - __main__ - INFO - Found price match: '70' with pattern: (\d+)k\s*(?:budget|pesos?|php)?
+2025-11-14 11:41:25,426 - __main__ - INFO - Converted 70k to 70000.0
+2025-11-14 11:41:25,426 - __main__ - INFO - Set max_price: 70000.0
+2025-11-14 11:41:25,426 - __main__ - INFO - Final price constraints: {'max_price': 70000.0}
+2025-11-14 11:41:25,426 - __main__ - INFO - PARSED QUERY: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 70k budget', 'component_type': None, 'brand': None, 'model_keywords': ['70k'], 'price_constraints': {'max_price': 70000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 11:41:25,440 - __main__ - INFO - Parsed query: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 70k budget', 'component_type': None, 'brand': None, 'model_keywords': ['70k'], 'price_constraints': {'max_price': 70000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 11:41:25,442 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-14 11:41:31,655 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-14 11:41:31,656 - __main__ - INFO - Request processed in 6.23s
+2025-11-14 11:41:31,657 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 11:41:31] "POST /generate HTTP/1.1" 200 -
+2025-11-14 11:56:25,008 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 11:56:25,008 - __main__ - INFO - Loading primary AI model...
+2025-11-14 11:56:34,211 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 11:56:34,214 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 11:56:34,215 - __main__ - INFO - Model Status: Loaded
+2025-11-14 11:56:34,215 - __main__ - INFO - Database Status: Connected
+2025-11-14 11:56:34,216 - __main__ - INFO - Debug Mode: False
+2025-11-14 11:56:34,233 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 11:56:34,234 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 11:58:54,378 - __main__ - INFO - Processing request: recommend a pc set that where LOL and Dota will run smoothly under 70k budget...
+2025-11-14 11:58:54,379 - __main__ - INFO - Extracting price from: recommend a pc set that where lol and dota will run smoothly under 70k budget
+2025-11-14 11:58:54,380 - __main__ - INFO - Found price match: '70' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-14 11:58:54,380 - __main__ - INFO - Using direct price: 70.0
+2025-11-14 11:58:54,381 - __main__ - INFO - Set default max_price: 70.0
+2025-11-14 11:58:54,384 - __main__ - INFO - Found price match: '70' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-14 11:58:54,385 - __main__ - INFO - Using direct price: 70.0
+2025-11-14 11:58:54,386 - __main__ - INFO - Set max_price: 70.0
+2025-11-14 11:58:54,387 - __main__ - INFO - Found price match: '70' with pattern: (\d+)k\s*(?:budget|pesos?|php)?
+2025-11-14 11:58:54,390 - __main__ - INFO - Converted 70k to 70000.0
+2025-11-14 11:58:54,391 - __main__ - INFO - Set max_price: 70000.0
+2025-11-14 11:58:54,394 - __main__ - INFO - Final price constraints: {'max_price': 70000.0}
+2025-11-14 11:58:54,396 - __main__ - INFO - PARSED QUERY: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 70k budget', 'component_type': None, 'brand': None, 'model_keywords': ['70k'], 'price_constraints': {'max_price': 70000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 11:58:54,398 - __main__ - INFO - Parsed query: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 70k budget', 'component_type': None, 'brand': None, 'model_keywords': ['70k'], 'price_constraints': {'max_price': 70000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 11:58:54,406 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-14 11:59:01,114 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-14 11:59:01,130 - __main__ - INFO - Request processed in 6.74s
+2025-11-14 11:59:01,131 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 11:59:01] "POST /generate HTTP/1.1" 200 -
+2025-11-14 13:09:07,114 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 13:09:07,114 - __main__ - INFO - Loading primary AI model...
+2025-11-14 13:09:27,966 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 13:09:27,966 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 13:09:27,966 - __main__ - INFO - Model Status: Loaded
+2025-11-14 13:09:27,966 - __main__ - INFO - Database Status: Connected
+2025-11-14 13:09:27,966 - __main__ - INFO - Debug Mode: False
+2025-11-14 13:09:28,200 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 13:09:28,200 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 13:12:30,161 - __main__ - INFO - Processing request: recommend a pc set that where LOL and Dota will run smoothly under 70k budget...
+2025-11-14 13:12:30,161 - __main__ - INFO - Extracting price from: recommend a pc set that where lol and dota will run smoothly under 70k budget
+2025-11-14 13:12:30,161 - __main__ - INFO - Found price match: '70' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-14 13:12:30,161 - __main__ - INFO - Using direct price: 70.0
+2025-11-14 13:12:30,161 - __main__ - INFO - Set default max_price: 70.0
+2025-11-14 13:12:30,161 - __main__ - INFO - Found price match: '70' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-14 13:12:30,161 - __main__ - INFO - Using direct price: 70.0
+2025-11-14 13:12:30,161 - __main__ - INFO - Set max_price: 70.0
+2025-11-14 13:12:30,161 - __main__ - INFO - Found price match: '70' with pattern: (\d+)k\s*(?:budget|pesos?|php)?
+2025-11-14 13:12:30,173 - __main__ - INFO - Converted 70k to 70000.0
+2025-11-14 13:12:30,174 - __main__ - INFO - Set max_price: 70000.0
+2025-11-14 13:12:30,176 - __main__ - INFO - Final price constraints: {'max_price': 70000.0}
+2025-11-14 13:12:30,178 - __main__ - INFO - PARSED QUERY: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 70k budget', 'component_type': None, 'brand': None, 'model_keywords': ['70k'], 'price_constraints': {'max_price': 70000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 13:12:30,186 - __main__ - INFO - Parsed query: {'original_query': 'recommend a pc set that where LOL and Dota will run smoothly under 70k budget', 'component_type': None, 'brand': None, 'model_keywords': ['70k'], 'price_constraints': {'max_price': 70000.0}, 'intent': 'search', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 13:12:30,189 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-14 13:12:37,646 - __main__ - INFO - Matched intent: budget_gaming
+2025-11-14 13:12:37,646 - __main__ - INFO - Request processed in 7.48s
+2025-11-14 13:12:37,646 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 13:12:37] "POST /generate HTTP/1.1" 200 -
+2025-11-14 13:34:42,239 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 13:34:42] "[33mPOST /title HTTP/1.1[0m" 404 -
+2025-11-14 13:34:42,772 - __main__ - INFO - Processing request: recommend a pc setup under 30k...
+2025-11-14 13:34:42,773 - __main__ - INFO - Extracting price from: recommend a pc setup under 30k
+2025-11-14 13:34:42,773 - __main__ - INFO - Found price match: '30' with pattern: under\s+₱?\s*(\d+(?:[,\d]*)?)
+2025-11-14 13:34:42,774 - __main__ - INFO - Using direct price: 30.0
+2025-11-14 13:34:42,775 - __main__ - INFO - Set default max_price: 30.0
+2025-11-14 13:34:42,775 - __main__ - INFO - Found price match: '30' with pattern: ₱?\s*(\d+(?:[,\d]*)?)\s*(?:pesos?|php)?
+2025-11-14 13:34:42,776 - __main__ - INFO - Using direct price: 30.0
+2025-11-14 13:34:42,777 - __main__ - INFO - Set max_price: 30.0
+2025-11-14 13:34:42,778 - __main__ - INFO - Found price match: '30' with pattern: (\d+)k\s*(?:budget|pesos?|php)?
+2025-11-14 13:34:42,782 - __main__ - INFO - Converted 30k to 30000.0
+2025-11-14 13:34:42,782 - __main__ - INFO - Set max_price: 30000.0
+2025-11-14 13:34:42,783 - __main__ - INFO - Final price constraints: {'max_price': 30000.0}
+2025-11-14 13:34:42,783 - __main__ - INFO - PARSED QUERY: {'original_query': 'recommend a pc setup under 30k', 'component_type': None, 'brand': None, 'model_keywords': ['30k'], 'price_constraints': {'max_price': 30000.0}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 13:34:42,787 - __main__ - INFO - Parsed query: {'original_query': 'recommend a pc setup under 30k', 'component_type': None, 'brand': None, 'model_keywords': ['30k'], 'price_constraints': {'max_price': 30000.0}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True, 'price_comparison_type': 'under'}
+2025-11-14 13:34:42,790 - __main__ - INFO - Query context: complete_build, PC-related: True
+2025-11-14 13:34:52,241 - __main__ - INFO - Matched intent: gaming_budget
+2025-11-14 13:34:52,242 - __main__ - INFO - Request processed in 9.47s
+2025-11-14 13:34:52,243 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 13:34:52] "POST /generate HTTP/1.1" 200 -
+2025-11-14 13:36:46,100 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 13:36:46] "[33mPOST /title HTTP/1.1[0m" 404 -
+2025-11-14 13:36:46,645 - __main__ - INFO - Processing request: asasasasa...
+2025-11-14 13:36:46,645 - __main__ - INFO - Extracting price from: asasasasa
+2025-11-14 13:36:46,646 - __main__ - INFO - Final price constraints: {}
+2025-11-14 13:36:46,647 - __main__ - INFO - PARSED QUERY: {'original_query': 'asasasasa', 'component_type': None, 'brand': None, 'model_keywords': [], 'price_constraints': {}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.0, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'pc_general', 'should_generate_complete_build': False, 'price_comparison_type': 'exact'}
+2025-11-14 13:36:46,649 - __main__ - INFO - Parsed query: {'original_query': 'asasasasa', 'component_type': None, 'brand': None, 'model_keywords': [], 'price_constraints': {}, 'intent': 'search', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.0, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'pc_general', 'should_generate_complete_build': False, 'price_comparison_type': 'exact'}
+2025-11-14 13:36:46,654 - __main__ - INFO - Query context: pc_general, PC-related: True
+2025-11-14 13:36:46,988 - __main__ - INFO - Request processed in 0.34s
+2025-11-14 13:36:46,988 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 13:36:46] "POST /generate HTTP/1.1" 200 -
+2025-11-14 13:45:49,067 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 13:45:49,067 - __main__ - INFO - Loading primary AI model...
+2025-11-14 13:45:57,225 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 13:45:57,228 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 13:45:57,229 - __main__ - INFO - Model Status: Loaded
+2025-11-14 13:45:57,229 - __main__ - INFO - Database Status: Connected
+2025-11-14 13:45:57,229 - __main__ - INFO - Debug Mode: False
+2025-11-14 13:45:57,246 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 13:45:57,249 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 14:56:42,224 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 14:56:42,224 - __main__ - INFO - Loading primary AI model...
+2025-11-14 14:56:49,644 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 14:56:49,644 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 14:56:49,644 - __main__ - INFO - Model Status: Loaded
+2025-11-14 14:56:49,660 - __main__ - INFO - Database Status: Connected
+2025-11-14 14:56:49,660 - __main__ - INFO - Debug Mode: False
+2025-11-14 14:56:49,678 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 14:56:49,678 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 15:02:05,770 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 15:02:05] "POST /title HTTP/1.1" 200 -
+2025-11-14 15:52:08,365 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 15:52:08] "POST /title HTTP/1.1" 200 -
+2025-11-14 15:55:23,614 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 15:55:23] "POST /title HTTP/1.1" 200 -
+2025-11-14 15:55:24,301 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-14 15:55:24,301 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '40'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.35, 'is_pc_related': True, 'build_intent_detected': False, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 15:55:40,366 - __main__ - INFO - Request processed in 16.07s
+2025-11-14 15:55:40,366 - __main__ - ERROR - Generation error: 'has_multiple_recommendations'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1775, in generate
+    "budget_analysis": recommendation.get("budget_analysis", {}),
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'has_multiple_recommendations'
+2025-11-14 15:55:40,385 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 15:55:40] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 20:16:21,545 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 20:16:21,545 - __main__ - INFO - Loading primary AI model...
+2025-11-14 20:16:42,333 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 20:16:42,333 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 20:16:42,333 - __main__ - INFO - Model Status: Loaded
+2025-11-14 20:16:42,333 - __main__ - INFO - Database Status: Connected
+2025-11-14 20:16:42,333 - __main__ - INFO - Debug Mode: False
+2025-11-14 20:16:42,609 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 20:16:42,609 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 20:21:38,429 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:21:38] "POST /title HTTP/1.1" 200 -
+2025-11-14 20:21:39,046 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 20:21:39,046 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 20:21:59,243 - __main__ - INFO - Request processed in 20.20s
+2025-11-14 20:21:59,244 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:21:59] "POST /generate HTTP/1.1" 200 -
+2025-11-14 20:40:38,770 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 20:40:38,770 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 20:40:47,712 - __main__ - ERROR - Generation error: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1761, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1461, in generate_smart_recommendation
+    recommendations = advanced_build_generator.generate_customized_recommendations(parsed_query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 849, in generate_customized_recommendations
+    budget_build = self.budget_aware_generator.generate_build_within_budget(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 710, in generate_build_within_budget
+    "budget_utilization": (total_cost / max_budget) * 100,
+                           ~~~~~~~~~~~^~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+2025-11-14 20:40:47,727 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:40:47] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 20:45:12,198 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 20:45:12,198 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 20:45:21,079 - __main__ - ERROR - Generation error: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1761, in generate
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1461, in generate_smart_recommendation
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 849, in generate_customized_recommendations
+    def __init__(self):
+                        
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 710, in generate_build_within_budget
+    # Convert price to float if it's Decimal
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+2025-11-14 20:45:21,157 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:45:21] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 20:51:04,514 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 20:51:04,515 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 20:51:08,873 - __main__ - ERROR - Generation error: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1761, in generate
+    "processing_time": f"{processing_time:.2f}s",
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1461, in generate_smart_recommendation
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 849, in generate_customized_recommendations
+    def __init__(self):
+                        
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 710, in generate_build_within_budget
+    # Convert price to float if it's Decimal
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+2025-11-14 20:51:08,878 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:51:08] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 20:51:52,086 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 20:51:52,088 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 20:51:55,874 - __main__ - ERROR - Generation error: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1761, in generate
+    "processing_time": f"{processing_time:.2f}s",
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1461, in generate_smart_recommendation
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 849, in generate_customized_recommendations
+    def __init__(self):
+                        
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 710, in generate_build_within_budget
+    # Convert price to float if it's Decimal
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for /: 'decimal.Decimal' and 'float'
+2025-11-14 20:51:55,879 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:51:55] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 20:53:51,854 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 20:53:51,854 - __main__ - INFO - Loading primary AI model...
+2025-11-14 20:54:04,983 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 20:54:04,983 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 20:54:04,983 - __main__ - INFO - Model Status: Loaded
+2025-11-14 20:54:04,983 - __main__ - INFO - Database Status: Connected
+2025-11-14 20:54:04,997 - __main__ - INFO - Debug Mode: False
+2025-11-14 20:54:05,176 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 20:54:05,176 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 20:55:31,155 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 20:55:31,155 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 20:55:31,571 - __main__ - ERROR - Generation error: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1740, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1440, in generate_smart_recommendation
+    recommendations = advanced_build_generator.generate_customized_recommendations(parsed_query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 884, in generate_customized_recommendations
+    budget_build = self.budget_aware_generator.generate_build_within_budget(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 714, in generate_build_within_budget
+    total_cost += price
+TypeError: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+2025-11-14 20:55:31,593 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 20:55:31] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:00:43,344 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:00:43,344 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:00:44,200 - __main__ - ERROR - Generation error: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1740, in generate
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1440, in generate_smart_recommendation
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 884, in generate_customized_recommendations
+    if max_budget:
+                   
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 714, in generate_build_within_budget
+TypeError: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+2025-11-14 21:00:44,200 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:00:44] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:02:12,572 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 21:02:12,572 - __main__ - INFO - Loading primary AI model...
+2025-11-14 21:02:21,229 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 21:02:21,229 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:02:21,229 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:02:21,229 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:02:21,229 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:02:21,255 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:02:21,256 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:02:45,967 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:02:45,970 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:02:46,348 - __main__ - ERROR - Generation error: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    recommendations = advanced_build_generator.generate_customized_recommendations(parsed_query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+    budget_build = self.budget_aware_generator.generate_build_within_budget(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 726, in generate_build_within_budget
+    total_cost += price
+TypeError: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+2025-11-14 21:02:46,366 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:02:46] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:04:47,359 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:04:47,359 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:04:47,692 - __main__ - ERROR - Generation error: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    recommendations = advanced_build_generator.generate_customized_recommendations(parsed_query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+    budget_build = self.budget_aware_generator.generate_build_within_budget(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 726, in generate_build_within_budget
+    total_cost += price
+TypeError: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+2025-11-14 21:04:47,714 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:04:47] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:08:09,462 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:08:09,463 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:08:09,742 - __main__ - ERROR - Generation error: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    recommendations = advanced_build_generator.generate_customized_recommendations(parsed_query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+    budget_build = self.budget_aware_generator.generate_build_within_budget(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 726, in generate_build_within_budget
+    total_cost += price
+TypeError: unsupported operand type(s) for +=: 'float' and 'decimal.Decimal'
+2025-11-14 21:08:09,742 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:08:09] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:08:43,826 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:08:43,826 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:08:43,826 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:08:43,826 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:08:43,826 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:08:43,826 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:09:22,206 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 21:09:22,206 - __main__ - INFO - Loading primary AI model...
+2025-11-14 21:09:32,305 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 21:09:32,305 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:09:32,305 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:09:32,305 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:09:32,305 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:09:32,332 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:09:32,332 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:09:43,515 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:09:43,525 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:09:43,552 - __main__ - ERROR - Generation error: isinstance() arg 2 must be a type, a tuple of types, or a union
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+    recommendation = generate_smart_recommendation(user_message, conversation_history)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    recommendations = advanced_build_generator.generate_customized_recommendations(parsed_query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+    budget_build = self.budget_aware_generator.generate_build_within_budget(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 701, in generate_build_within_budget
+    max_budget = to_float(max_budget)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 62, in to_float
+    if isinstance(value, decimal):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: isinstance() arg 2 must be a type, a tuple of types, or a union
+2025-11-14 21:09:43,566 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:09:43] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:13:02,478 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:13:02,479 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:13:02,480 - __main__ - ERROR - Generation error: isinstance() arg 2 must be a type, a tuple of types, or a union
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    if is_complete_build:
+                          
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 701, in generate_build_within_budget
+    # Convert max_budget to float if it's Decimal
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 62, in to_float
+    """Convert Decimal, int, or float to float"""
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: isinstance() arg 2 must be a type, a tuple of types, or a union
+2025-11-14 21:13:02,504 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:13:02] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:13:39,320 - __main__ - INFO - Processing request: -
+2025-11-14 21:13:02,478 - __main__ - 
+INFO - Processing request: PC BUILD UNDER 35k budget... (Thr... (Thread: 4)
+2025-11-14 21:13:39,321 - __main__ - INFO - Parsed query: {'original_query': '-\n2025-11-14 21:13:02,478 - __main__ - \nINFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)       \n2025-11-14 21:13:02,479 - __main__ - \nINFO - Parsed query: {\'original_query\': \'PC BUILD UNDER 35k budget\', \'component_type\': None, \'brand\': None, \'model_keywords\': [\'35k\'], \'price_constraints\': {\'max_price\': 35000.0}, \'intent\': \'build\', \'performance_needs\': [], \'specific_model_detected\': False, \'confidence_score\': 0.55, \'is_pc_related\': True, \'build_intent_detected\': True, \'query_context\': \'complete_build\', \'should_generate_complete_build\': \nTrue}\n2025-11-14 21:13:02,480 - __main__ - \nERROR - Generation error: isinstance() arg 2 must be a type, a tuple of types, or a union\nTraceback (most recent call last):   \n  File "C:\\xampp\\htdocs\\portfolio\\ai-chatbot\\ai_service\\app.py", line 1752, in generate\n  File "C:\\xampp\\htdocs\\portfolio\\ai-chatbot\\ai_service\\app.py", line 1452, in generate_smart_recommendation   \n    if is_complete_build:\n\n  File "C:\\xampp\\htdocs\\portfolio\\ai-chatbot\\ai_service\\app.py", line 896, in generate_customized_recommendations\n  File "C:\\xampp\\htdocs\\portfolio\\ai-chatbot\\ai_service\\app.py", line 701, in generate_build_within_budget     \n    # Convert max_budget to float if \nit\'s Decimal\n                 ^^^^^^^^^^^^^^^^^^^^  File "C:\\xampp\\htdocs\\portfolio\\ai-chatbot\\ai_service\\app.py", line 62, \nin to_float\n    """Convert Decimal, int, or float to float"""\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^    \nTypeError: isinstance() arg 2 must be a type, a tuple of types, or a union2025-11-14 21:13:02,504 - werkzeug - \nINFO - 127.0.0.1 - - [14/Nov/2025 21:13:02] "POST /generate HTTP/1.1" 500 \n-', 'component_type': None, 'brand': None, 'model_keywords': ['479', '896', '1', '1752', '127', '504', '478', '4', '2', '500', '62', '11', 'union2025', '35k', '1452', '55', '480', '701', '2025', '35000', '13', '21', '14', '0', '02'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': True, 'confidence_score': 0.7, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:13:39,328 - __main__ - ERROR - Generation error: isinstance() arg 2 must be a type, a tuple of types, or a union
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    if is_complete_build:
+                          
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 701, in generate_build_within_budget
+    # Convert max_budget to float if it's Decimal
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 62, in to_float
+    """Convert Decimal, int, or float to float"""
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: isinstance() arg 2 must be a type, a tuple of types, or a union
+2025-11-14 21:13:39,331 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:13:39] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:15:33,526 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:15:33,527 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:15:33,528 - __main__ - ERROR - Generation error: isinstance() arg 2 must be a type, a tuple of types, or a union
+Traceback (most recent call last):
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1752, in generate
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 1452, in generate_smart_recommendation
+    multiple_recommendations = recommendations.get("builds", {})
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 896, in generate_customized_recommendations
+    max_budget * 0.7, performance_needs, include_peripherals, use_case
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 701, in generate_build_within_budget
+    # Convert max_budget to float if it's Decimal
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\xampp\htdocs\portfolio\ai-chatbot\ai_service\app.py", line 62, in to_float
+    """Convert Decimal, int, or float to float"""
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: isinstance() arg 2 must be a type, a tuple of types, or a union
+2025-11-14 21:15:33,531 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:15:33] "[35m[1mPOST /generate HTTP/1.1[0m" 500 -
+2025-11-14 21:15:47,717 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:15:47,717 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:15:47,717 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:15:47,717 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:15:47,717 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:15:47,726 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:16:03,295 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 21:16:03,295 - __main__ - INFO - Loading primary AI model...
+2025-11-14 21:16:10,977 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 21:16:10,986 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:16:10,986 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:16:10,987 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:16:10,987 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:16:11,004 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:16:11,004 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:16:18,429 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:16:18,434 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:16:57,787 - __main__ - INFO - Request processed in 39.36s
+2025-11-14 21:16:57,787 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:16:57] "POST /generate HTTP/1.1" 200 -
+2025-11-14 21:17:14,823 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-14 21:17:14,823 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:17:51,422 - __main__ - INFO - Request processed in 36.60s
+2025-11-14 21:17:51,424 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:17:51] "POST /generate HTTP/1.1" 200 -
+2025-11-14 21:18:52,915 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:18:52] "POST /title HTTP/1.1" 200 -
+2025-11-14 21:18:53,417 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 9)
+2025-11-14 21:18:53,417 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:19:29,460 - __main__ - INFO - Request processed in 36.04s
+2025-11-14 21:19:29,460 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:19:29] "POST /generate HTTP/1.1" 200 -
+2025-11-14 21:24:42,899 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-14 21:24:42,899 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '40'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:25:05,624 - __main__ - INFO - Request processed in 22.72s
+2025-11-14 21:25:05,627 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:25:05] "POST /generate HTTP/1.1" 200 -
+2025-11-14 21:27:24,248 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:27:24,248 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:27:24,249 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:27:24,249 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:27:24,268 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:27:24,269 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:28:16,761 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 21:28:16,761 - __main__ - INFO - Loading primary AI model...
+2025-11-14 21:28:41,957 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 21:28:41,973 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 21:28:41,973 - __main__ - INFO - Model Status: Loaded
+2025-11-14 21:28:41,982 - __main__ - INFO - Database Status: Connected
+2025-11-14 21:28:41,984 - __main__ - INFO - Debug Mode: False
+2025-11-14 21:28:42,286 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 21:28:42,288 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:28:50,694 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-14 21:28:50,694 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:29:08,251 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-14 21:29:08,251 - __main__ - INFO - Using balanced build: 6 components
+2025-11-14 21:29:24,294 - __main__ - INFO - Request processed in 33.60s
+2025-11-14 21:29:24,294 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:29:24] "POST /generate HTTP/1.1" 200 -
+2025-11-14 21:33:34,218 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-14 21:33:34,219 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:33:52,381 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-14 21:33:52,381 - __main__ - INFO - Using balanced build: 6 components
+2025-11-14 21:34:10,910 - __main__ - INFO - Request processed in 36.69s
+2025-11-14 21:34:10,910 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:34:10] "POST /generate HTTP/1.1" 200 -
+2025-11-14 21:39:01,002 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-14 21:39:01,003 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 21:39:20,341 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-14 21:39:20,342 - __main__ - INFO - Using balanced build: 6 components
+2025-11-14 21:39:34,975 - __main__ - INFO - Request processed in 33.97s
+2025-11-14 21:39:34,975 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 21:39:34] "POST /generate HTTP/1.1" 200 -
+2025-11-14 23:43:49,521 - __main__ - INFO - Database connection pool created successfully
+2025-11-14 23:43:49,582 - __main__ - INFO - Loading primary AI model...
+2025-11-14 23:44:12,057 - __main__ - INFO - Primary model loaded successfully!
+2025-11-14 23:44:12,062 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-14 23:44:12,063 - __main__ - INFO - Model Status: Loaded
+2025-11-14 23:44:12,063 - __main__ - INFO - Database Status: Connected
+2025-11-14 23:44:12,064 - __main__ - INFO - Debug Mode: False
+2025-11-14 23:44:12,822 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-14 23:44:12,824 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 23:44:25,541 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-14 23:44:25,547 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '40'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-14 23:44:37,651 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-14 23:44:37,652 - __main__ - INFO - Using balanced build: 6 components
+2025-11-14 23:44:48,589 - __main__ - INFO - Request processed in 23.05s
+2025-11-14 23:44:48,592 - werkzeug - INFO - 127.0.0.1 - - [14/Nov/2025 23:44:48] "POST /generate HTTP/1.1" 200 -
+2025-11-15 00:26:50,869 - __main__ - INFO - Database connection pool created successfully
+2025-11-15 00:26:50,929 - __main__ - INFO - Loading primary AI model...
+2025-11-15 00:27:22,056 - __main__ - INFO - Primary model loaded successfully!
+2025-11-15 00:27:22,056 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-15 00:27:22,072 - __main__ - INFO - Model Status: Loaded
+2025-11-15 00:27:22,072 - __main__ - INFO - Database Status: Connected
+2025-11-15 00:27:22,072 - __main__ - INFO - Debug Mode: False
+2025-11-15 00:27:22,513 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-15 00:27:22,540 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 00:31:38,524 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-15 00:31:38,524 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 00:31:49,993 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 00:31:49,993 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 00:32:00,037 - __main__ - INFO - Request processed in 21.51s
+2025-11-15 00:32:00,040 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 00:32:00] "POST /generate HTTP/1.1" 200 -
+2025-11-15 00:40:21,890 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-15 00:40:21,893 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 00:40:33,980 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 00:40:33,980 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 00:40:43,544 - __main__ - INFO - Request processed in 21.65s
+2025-11-15 00:40:43,546 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 00:40:43] "POST /generate HTTP/1.1" 200 -
+2025-11-15 00:46:23,040 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-15 00:46:23,119 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 00:46:34,079 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 00:46:34,079 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 00:46:43,803 - __main__ - INFO - Request processed in 20.76s
+2025-11-15 00:46:43,818 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 00:46:43] "POST /generate HTTP/1.1" 200 -
+2025-11-15 00:47:29,937 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 00:47:29] "POST /title HTTP/1.1" 200 -
+2025-11-15 00:47:30,478 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 11)
+2025-11-15 00:47:30,478 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 00:47:41,075 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 00:47:41,075 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 00:47:50,846 - __main__ - INFO - Request processed in 20.37s
+2025-11-15 00:47:50,847 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 00:47:50] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:01:19,834 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 70,000 budget... (Thread: 11)
+2025-11-15 01:01:19,834 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 70,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '70'], 'price_constraints': {'min_price': 70000.0, 'max_price': 70000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:01:30,161 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 01:01:30,161 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:01:40,344 - __main__ - INFO - Request processed in 20.51s
+2025-11-15 01:01:40,346 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:01:40] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:04:36,337 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:04:36] "POST /title HTTP/1.1" 200 -
+2025-11-15 01:04:36,977 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 70,000 budget... (Thread: 12)
+2025-11-15 01:04:36,977 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 70,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '70'], 'price_constraints': {'min_price': 70000.0, 'max_price': 70000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:04:47,274 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 01:04:47,274 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:04:57,221 - __main__ - INFO - Request processed in 20.24s
+2025-11-15 01:04:57,221 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:04:57] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:05:32,830 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 70,000 budget... (Thread: 2)
+2025-11-15 01:05:32,830 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 70,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '70'], 'price_constraints': {'min_price': 70000.0, 'max_price': 70000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:05:43,303 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 01:05:43,303 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:05:53,134 - __main__ - INFO - Request processed in 20.30s
+2025-11-15 01:05:53,134 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:05:53] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:46:30,245 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 70,000 budget... (Thread: 2)
+2025-11-15 01:46:30,271 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 70,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '70'], 'price_constraints': {'min_price': 70000.0, 'max_price': 70000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:46:40,743 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 01:46:40,743 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:46:50,651 - __main__ - INFO - Request processed in 20.41s
+2025-11-15 01:46:50,706 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:46:50] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:47:23,531 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 70,000 budget... (Thread: 2)
+2025-11-15 01:47:23,531 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 70,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['000', '70'], 'price_constraints': {'min_price': 70000.0, 'max_price': 70000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:47:33,836 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 01:47:33,837 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:47:43,884 - __main__ - INFO - Request processed in 20.35s
+2025-11-15 01:47:43,923 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:47:43] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:52:23,605 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-15 01:52:23,605 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:52:30,204 - __main__ - INFO - Build generation results: builds=['budget', 'balanced'], balanced_count=6, budget_feasible=True
+2025-11-15 01:52:30,204 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:52:37,462 - __main__ - INFO - Request processed in 13.88s
+2025-11-15 01:52:37,462 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:52:37] "POST /generate HTTP/1.1" 200 -
+2025-11-15 01:55:56,858 - __main__ - INFO - Processing request: PC BUILD UNDER 45k budget... (Thread: 4)
+2025-11-15 01:55:56,860 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 01:56:06,328 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 01:56:06,328 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 01:56:16,346 - __main__ - INFO - Request processed in 19.49s
+2025-11-15 01:56:16,349 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 01:56:16] "POST /generate HTTP/1.1" 200 -
+2025-11-15 02:01:38,652 - __main__ - INFO - Processing request: PC BUILD UNDER 55K budget FOR GAMING... (Thread: 4)
+2025-11-15 02:01:38,652 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 55K budget FOR GAMING', 'component_type': None, 'brand': None, 'model_keywords': ['55k'], 'price_constraints': {'max_price': 55000.0}, 'intent': 'build', 'performance_needs': ['gaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 02:01:50,025 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 02:01:50,025 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 02:01:59,820 - __main__ - INFO - Request processed in 21.17s
+2025-11-15 02:01:59,823 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 02:01:59] "POST /generate HTTP/1.1" 200 -
+2025-11-15 02:06:17,448 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-15 02:06:17,449 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 02:06:28,134 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_feasible=True
+2025-11-15 02:06:28,151 - __main__ - INFO - Using balanced build: 6 components
+2025-11-15 02:06:37,634 - __main__ - INFO - Request processed in 20.19s
+2025-11-15 02:06:37,650 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 02:06:37] "POST /generate HTTP/1.1" 200 -
+2025-11-15 21:06:01,832 - __main__ - INFO - Database connection pool created successfully
+2025-11-15 21:06:01,832 - __main__ - INFO - Loading primary AI model...
+2025-11-15 21:06:27,881 - __main__ - INFO - Primary model loaded successfully!
+2025-11-15 21:06:27,897 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-15 21:06:27,897 - __main__ - INFO - Model Status: Loaded
+2025-11-15 21:06:27,897 - __main__ - INFO - Database Status: Connected
+2025-11-15 21:06:27,900 - __main__ - INFO - Debug Mode: False
+2025-11-15 21:06:28,246 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-15 21:06:28,283 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 21:09:40,417 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 21:09:40] "POST /title HTTP/1.1" 200 -
+2025-11-15 21:09:41,099 - __main__ - INFO - Processing request: provide pc setup under 45k budget... (Thread: 13)
+2025-11-15 21:09:41,103 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 21:09:41,107 - __main__ - INFO - Generating premade build for ₱30,000 (target: ₱29,700 - 99% utilization)
+2025-11-15 21:12:02,658 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 21:12:02,658 - __main__ - INFO - Generating premade build for ₱45,000 (target: ₱44,550 - 99% utilization)
+2025-11-15 21:22:18,521 - __main__ - INFO - Processing request: provide pc setup under 45k budget... (Thread: 13)
+2025-11-15 21:22:18,545 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 21:22:18,561 - __main__ - INFO - Generating premade build for ₱30,000 (target: ₱29,700 - 99% utilization)
+2025-11-15 21:23:41,646 - __main__ - INFO - Processing request: provide pc setup under 45k budget... (Thread: 13)
+2025-11-15 21:23:41,711 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 21:23:41,751 - __main__ - INFO - Generating premade build for ₱30,000 (target: ₱29,700 - 99% utilization)
+2025-11-15 21:24:57,588 - __main__ - INFO - Processing request: provide pc setup under 45k budget... (Thread: 3)
+2025-11-15 21:24:57,621 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 21:24:57,688 - __main__ - INFO - Generating premade build for ₱30,000 (target: ₱29,700 - 99% utilization)
+2025-11-15 21:30:31,666 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 21:30:31,866 - __main__ - INFO - Generating premade build for ₱45,000 (target: ₱44,550 - 99% utilization)
+2025-11-15 21:33:40,330 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 21:33:40,563 - __main__ - INFO - Generating premade build for ₱45,000 (target: ₱44,550 - 99% utilization)
+2025-11-15 21:35:11,792 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 21:35:11,875 - __main__ - INFO - Generating premade build for ₱45,000 (target: ₱44,550 - 99% utilization)
+2025-11-15 21:36:00,835 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 21:36:00] "GET /health HTTP/1.1" 200 -
+2025-11-15 21:36:01,199 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 21:36:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-15 22:09:21,351 - __main__ - INFO - Processing request: provide pc setup under 45k budget... (Thread: 3)
+2025-11-15 22:09:21,429 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 22:09:21,456 - __main__ - INFO - Generating premade build for ₱30,000 (target: ₱29,700 - 99% utilization)
+2025-11-15 22:10:21,696 - __main__ - INFO - Processing request: provide pc setup under 145k budget... (Thread: 3)
+2025-11-15 22:10:21,745 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 145k budget', 'component_type': None, 'brand': None, 'model_keywords': ['145k'], 'price_constraints': {'max_price': 145000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 22:10:22,321 - __main__ - INFO - Generating premade build for ₱100,000 (target: ₱99,000 - 99% utilization)
+2025-11-15 22:15:14,590 - __main__ - INFO - Database connection pool created successfully
+2025-11-15 22:15:14,590 - __main__ - INFO - Loading primary AI model...
+2025-11-15 22:15:29,601 - __main__ - INFO - Primary model loaded successfully!
+2025-11-15 22:15:29,617 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-15 22:15:29,617 - __main__ - INFO - Model Status: Loaded
+2025-11-15 22:15:29,617 - __main__ - INFO - Database Status: Connected
+2025-11-15 22:15:29,617 - __main__ - INFO - Debug Mode: False
+2025-11-15 22:15:29,979 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-15 22:15:29,980 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 22:16:19,049 - __main__ - INFO - Processing request: provide pc setup under 145k budget... (Thread: 3)
+2025-11-15 22:16:19,065 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 145k budget', 'component_type': None, 'brand': None, 'model_keywords': ['145k'], 'price_constraints': {'max_price': 145000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 22:16:19,068 - __main__ - INFO - Generating premade build for ₱100,000 (target: ₱99,000 - 99% utilization)
+2025-11-15 22:16:28,821 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱99,000, max: ₱100,000
+2025-11-15 22:16:28,821 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:28,821 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:28,821 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:28,821 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:28,821 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:28,821 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:28,821 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:28,821 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:29,026 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:29,026 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱52,054.80 in 0.21s (50001 iterations)
+2025-11-15 22:16:29,026 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱97,000, max: ₱100,000
+2025-11-15 22:16:29,026 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:29,026 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:29,026 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:29,026 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:29,026 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:29,026 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:29,026 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:29,026 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:29,224 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:29,224 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱52,054.80 in 0.20s (50001 iterations)
+2025-11-15 22:16:29,224 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱95,000, max: ₱100,000
+2025-11-15 22:16:29,224 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:29,224 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:29,224 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:29,224 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:29,224 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:29,224 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:29,224 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:29,224 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:29,409 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:29,409 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱52,054.80 in 0.19s (50001 iterations)
+2025-11-15 22:16:29,409 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱98,000, max: ₱100,000
+2025-11-15 22:16:29,409 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:29,409 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:29,409 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:29,409 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:29,409 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:29,409 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:29,409 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:29,409 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:29,640 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:29,640 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱52,054.80 in 0.23s (50001 iterations)
+2025-11-15 22:16:29,640 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 22:16:29,640 - __main__ - WARNING - Budget build generation failed for ₱101,500
+2025-11-15 22:16:29,640 - __main__ - INFO - Generating premade build for ₱150,000 (target: ₱148,500 - 99% utilization)
+2025-11-15 22:16:39,439 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱148,500, max: ₱150,000
+2025-11-15 22:16:39,439 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:39,439 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:39,439 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:39,439 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:39,439 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:39,439 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:39,439 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:39,439 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:39,631 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:39,631 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.19s (50001 iterations)
+2025-11-15 22:16:39,631 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱145,500, max: ₱150,000
+2025-11-15 22:16:39,631 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:39,631 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:39,631 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:39,631 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:39,631 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:39,631 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:39,631 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:39,631 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:39,860 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:39,860 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.23s (50001 iterations)
+2025-11-15 22:16:39,860 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱142,500, max: ₱150,000
+2025-11-15 22:16:39,860 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:39,860 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:39,860 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:39,860 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:39,860 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:39,860 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:39,860 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:39,875 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:40,084 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:40,084 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.22s (50001 iterations)
+2025-11-15 22:16:40,084 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱147,000, max: ₱150,000
+2025-11-15 22:16:40,084 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:40,084 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:40,099 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:40,099 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:40,099 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:40,099 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:40,099 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:40,103 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:40,309 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:40,309 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.23s (50001 iterations)
+2025-11-15 22:16:40,325 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 22:16:40,325 - __main__ - WARNING - Balanced build generation failed for ₱145,000
+2025-11-15 22:16:40,325 - __main__ - INFO - Generating premade build for ₱150,000 (target: ₱148,500 - 99% utilization)
+2025-11-15 22:16:50,217 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱148,500, max: ₱150,000
+2025-11-15 22:16:50,217 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,217 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:50,217 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:50,217 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:50,217 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,217 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:50,217 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:50,217 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:50,448 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:50,448 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.23s (50001 iterations)
+2025-11-15 22:16:50,448 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱145,500, max: ₱150,000
+2025-11-15 22:16:50,448 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,448 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:50,448 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:50,448 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:50,448 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,448 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:50,448 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:50,448 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:50,655 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:50,655 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.21s (50001 iterations)
+2025-11-15 22:16:50,656 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱142,500, max: ₱150,000
+2025-11-15 22:16:50,657 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,657 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:50,658 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:50,658 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:50,659 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,660 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:50,660 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:50,662 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:50,910 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:50,910 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.25s (50001 iterations)
+2025-11-15 22:16:50,910 - __main__ - INFO - _find_compatible_combination: Searching for 8 component types, target: ₱147,000, max: ₱150,000
+2025-11-15 22:16:50,910 - __main__ - INFO -   cpu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,910 - __main__ - INFO -   motherboard: 10 candidates (limited from 30)
+2025-11-15 22:16:50,910 - __main__ - INFO -   ram: 10 candidates (limited from 30)
+2025-11-15 22:16:50,910 - __main__ - INFO -   storage: 10 candidates (limited from 30)
+2025-11-15 22:16:50,910 - __main__ - INFO -   psu: 10 candidates (limited from 30)
+2025-11-15 22:16:50,910 - __main__ - INFO -   case: 10 candidates (limited from 30)
+2025-11-15 22:16:50,910 - __main__ - INFO -   cpu_cooler: 0 candidates (limited from 0)
+2025-11-15 22:16:50,910 - __main__ - INFO -   case_fans: 0 candidates (limited from 0)
+2025-11-15 22:16:51,130 - __main__ - WARNING - _find_compatible_combination: Max iterations reached, returning best found so far
+2025-11-15 22:16:51,130 - __main__ - INFO - _find_compatible_combination: Found combination with 6 components, total: ₱78,331.68 in 0.22s (50001 iterations)
+2025-11-15 22:16:51,130 - __main__ - WARNING - Failed to generate premade build, using fallback
+2025-11-15 22:16:51,130 - __main__ - WARNING - Premium build generation failed for ₱155,000
+2025-11-15 22:16:51,130 - __main__ - WARNING - All premade builds failed, falling back to direct build generator
+2025-11-15 22:16:54,436 - __main__ - INFO - Redistributing ₱91,969.12 to maximize budget use
+2025-11-15 22:16:54,731 - __main__ - INFO - Upgraded cpu: +₱3,870.16, Remaining: ₱88,098.96
+2025-11-15 22:16:55,015 - __main__ - INFO - Upgraded motherboard: +₱269.36, Remaining: ₱87,829.60
+2025-11-15 22:16:55,370 - __main__ - INFO - Upgraded ram: +₱165.76, Remaining: ₱87,663.84
+2025-11-15 22:16:55,706 - __main__ - INFO - Upgraded storage: +₱168.00, Remaining: ₱87,495.84
+2025-11-15 22:16:56,114 - __main__ - INFO - Upgraded psu: +₱564.48, Remaining: ₱86,931.36
+2025-11-15 22:16:56,584 - __main__ - INFO - Upgraded case: +₱21.84, Remaining: ₱86,909.52
+2025-11-15 22:16:56,584 - __main__ - INFO - Aggressively upgrading components with remaining ₱86,909.52
+2025-11-15 22:16:56,860 - __main__ - INFO - Pass 1: Upgraded case by ₱223.44, Remaining: ₱86,686.08
+2025-11-15 22:16:57,211 - __main__ - INFO - Pass 1: Upgraded storage by ₱250.88, Remaining: ₱86,435.20
+2025-11-15 22:16:57,546 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,049.44, Remaining: ₱85,385.76
+2025-11-15 22:16:57,951 - __main__ - INFO - Pass 1: Upgraded ram by ₱135.52, Remaining: ₱85,250.24
+2025-11-15 22:16:58,246 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱384.16, Remaining: ₱84,866.08
+2025-11-15 22:16:58,511 - __main__ - INFO - Pass 1: Upgraded cpu by ₱66,752.00, Remaining: ₱18,114.08
+2025-11-15 22:16:58,873 - __main__ - INFO - Pass 2: Upgraded case by ₱90.72, Remaining: ₱18,023.36
+2025-11-15 22:16:59,203 - __main__ - INFO - Pass 2: Upgraded storage by ₱416.64, Remaining: ₱17,606.72
+2025-11-15 22:16:59,639 - __main__ - INFO - Pass 2: Upgraded ram by ₱320.88, Remaining: ₱17,285.84
+2025-11-15 22:16:59,940 - __main__ - INFO - Pass 2: Upgraded psu by ₱756.00, Remaining: ₱16,529.84
+2025-11-15 22:17:00,237 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱466.48, Remaining: ₱16,063.36
+2025-11-15 22:17:01,190 - __main__ - INFO - Pass 3: Upgraded case by ₱245.84, Remaining: ₱15,817.52
+2025-11-15 22:17:01,636 - __main__ - INFO - Pass 3: Upgraded storage by ₱172.48, Remaining: ₱15,645.04
+2025-11-15 22:17:01,951 - __main__ - INFO - Pass 3: Upgraded ram by ₱183.12, Remaining: ₱15,461.92
+2025-11-15 22:17:02,227 - __main__ - INFO - Pass 3: Upgraded psu by ₱950.32, Remaining: ₱14,511.60
+2025-11-15 22:17:02,607 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱1,120.00, Remaining: ₱13,391.60
+2025-11-15 22:17:03,491 - __main__ - INFO - Pass 4: Upgraded case by ₱336.00, Remaining: ₱13,055.60
+2025-11-15 22:17:03,874 - __main__ - INFO - Pass 4: Upgraded storage by ₱353.92, Remaining: ₱12,701.68
+2025-11-15 22:17:04,285 - __main__ - INFO - Pass 4: Upgraded ram by ₱392.00, Remaining: ₱12,309.68
+2025-11-15 22:17:04,821 - __main__ - INFO - Pass 4: Upgraded psu by ₱1,270.64, Remaining: ₱11,039.04
+2025-11-15 22:17:05,163 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱1,067.92, Remaining: ₱9,971.12
+2025-11-15 22:17:05,942 - __main__ - INFO - Pass 5: Upgraded case by ₱269.36, Remaining: ₱9,701.76
+2025-11-15 22:17:06,231 - __main__ - INFO - Pass 5: Upgraded storage by ₱206.08, Remaining: ₱9,495.68
+2025-11-15 22:17:06,606 - __main__ - INFO - Pass 5: Upgraded ram by ₱194.88, Remaining: ₱9,300.80
+2025-11-15 22:17:06,959 - __main__ - INFO - Pass 5: Upgraded psu by ₱1,078.00, Remaining: ₱8,222.80
+2025-11-15 22:17:07,390 - __main__ - INFO - Pass 5: Upgraded motherboard by ₱898.24, Remaining: ₱7,324.56
+2025-11-15 22:17:08,026 - __main__ - INFO - Pass 6: Upgraded case by ₱341.60, Remaining: ₱6,982.96
+2025-11-15 22:17:08,411 - __main__ - INFO - Pass 6: Upgraded storage by ₱448.00, Remaining: ₱6,534.96
+2025-11-15 22:17:08,757 - __main__ - INFO - Pass 6: Upgraded ram by ₱351.68, Remaining: ₱6,183.28
+2025-11-15 22:17:09,226 - __main__ - INFO - Pass 6: Upgraded psu by ₱1,908.48, Remaining: ₱4,274.80
+2025-11-15 22:17:09,548 - __main__ - INFO - Pass 6: Upgraded motherboard by ₱907.76, Remaining: ₱3,367.04
+2025-11-15 22:17:10,176 - __main__ - INFO - Pass 7: Upgraded case by ₱173.04, Remaining: ₱3,194.00
+2025-11-15 22:17:10,496 - __main__ - INFO - Pass 7: Upgraded storage by ₱392.00, Remaining: ₱2,802.00
+2025-11-15 22:17:10,907 - __main__ - INFO - Pass 7: Upgraded ram by ₱267.12, Remaining: ₱2,534.88
+2025-11-15 22:17:11,213 - __main__ - INFO - Pass 7: Upgraded psu by ₱2,507.68, Remaining: ₱27.20
+2025-11-15 22:17:11,213 - __main__ - INFO - Direct build generation succeeded: 6 components, ₱144,972.80
+2025-11-15 22:17:11,213 - __main__ - INFO - Build generation results: builds=['balanced'], balanced_count=6, budget_count=0, premium_count=0, budget_feasible=True
+2025-11-15 22:17:11,213 - __main__ - INFO - Trying balanced build: 6 components
+2025-11-15 22:17:16,661 - __main__ - INFO - Request processed in 57.61s
+2025-11-15 22:17:16,697 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 22:17:16] "POST /generate HTTP/1.1" 200 -
+2025-11-15 22:22:22,434 - __main__ - INFO - Database connection pool created successfully
+2025-11-15 22:22:22,434 - __main__ - INFO - Loading primary AI model...
+2025-11-15 22:22:45,913 - __main__ - INFO - Primary model loaded successfully!
+2025-11-15 22:22:45,913 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-15 22:22:45,913 - __main__ - INFO - Model Status: Loaded
+2025-11-15 22:22:45,913 - __main__ - INFO - Database Status: Connected
+2025-11-15 22:22:45,913 - __main__ - INFO - Debug Mode: False
+2025-11-15 22:22:46,470 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-15 22:22:46,470 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 22:24:21,438 - __main__ - INFO - Processing request: provide pc setup under 145k budget... (Thread: 3)
+2025-11-15 22:24:21,438 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 145k budget', 'component_type': None, 'brand': None, 'model_keywords': ['145k'], 'price_constraints': {'max_price': 145000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 22:24:21,447 - __main__ - INFO - Generating premade build for ₱100,000 (target: 99% utilization)
+2025-11-15 22:24:25,123 - __main__ - INFO - Redistributing ₱61,734.64 to maximize budget use
+2025-11-15 22:24:25,446 - __main__ - INFO - Upgraded cpu: +₱840.00, Remaining: ₱60,894.64
+2025-11-15 22:24:25,814 - __main__ - INFO - Upgraded ram: +₱112.00, Remaining: ₱60,782.64
+2025-11-15 22:24:26,118 - __main__ - INFO - Upgraded motherboard: +₱301.28, Remaining: ₱60,481.36
+2025-11-15 22:24:26,448 - __main__ - INFO - Upgraded storage: +₱67.76, Remaining: ₱60,413.60
+2025-11-15 22:24:26,869 - __main__ - INFO - Upgraded psu: +₱484.40, Remaining: ₱59,929.20
+2025-11-15 22:24:27,195 - __main__ - INFO - Upgraded case: +₱5.04, Remaining: ₱59,924.16
+2025-11-15 22:24:27,226 - __main__ - INFO - Aggressively upgrading components with remaining ₱59,924.16
+2025-11-15 22:24:27,675 - __main__ - INFO - Pass 1: Upgraded case by ₱141.12, Remaining: ₱59,783.04
+2025-11-15 22:24:27,945 - __main__ - INFO - Pass 1: Upgraded storage by ₱224.00, Remaining: ₱59,559.04
+2025-11-15 22:24:28,292 - __main__ - INFO - Pass 1: Upgraded ram by ₱168.00, Remaining: ₱59,391.04
+2025-11-15 22:24:28,722 - __main__ - INFO - Pass 1: Upgraded psu by ₱747.60, Remaining: ₱58,643.44
+2025-11-15 22:24:29,046 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱612.64, Remaining: ₱58,030.80
+2025-11-15 22:24:29,438 - __main__ - INFO - Pass 1: Upgraded cpu by ₱2,092.72, Remaining: ₱55,938.08
+2025-11-15 22:24:29,717 - __main__ - INFO - Pass 2: Upgraded case by ₱139.44, Remaining: ₱55,798.64
+2025-11-15 22:24:30,075 - __main__ - INFO - Pass 2: Upgraded storage by ₱226.24, Remaining: ₱55,572.40
+2025-11-15 22:24:30,524 - __main__ - INFO - Pass 2: Upgraded ram by ₱116.48, Remaining: ₱55,455.92
+2025-11-15 22:24:30,866 - __main__ - INFO - Pass 2: Upgraded psu by ₱936.88, Remaining: ₱54,519.04
+2025-11-15 22:24:31,249 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱658.56, Remaining: ₱53,860.48
+2025-11-15 22:24:31,523 - __main__ - INFO - Pass 2: Upgraded cpu by ₱2,331.84, Remaining: ₱51,528.64
+2025-11-15 22:24:31,952 - __main__ - INFO - Pass 3: Upgraded case by ₱168.00, Remaining: ₱51,360.64
+2025-11-15 22:24:32,392 - __main__ - INFO - Pass 3: Upgraded storage by ₱109.76, Remaining: ₱51,250.88
+2025-11-15 22:24:32,703 - __main__ - INFO - Pass 3: Upgraded ram by ₱275.52, Remaining: ₱50,975.36
+2025-11-15 22:24:33,086 - __main__ - INFO - Pass 3: Upgraded psu by ₱743.12, Remaining: ₱50,232.24
+2025-11-15 22:24:33,334 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱517.44, Remaining: ₱49,714.80
+2025-11-15 22:24:33,694 - __main__ - INFO - Pass 3: Upgraded cpu by ₱3,494.40, Remaining: ₱46,220.40
+2025-11-15 22:24:34,144 - __main__ - INFO - Pass 4: Upgraded case by ₱112.00, Remaining: ₱46,108.40
+2025-11-15 22:24:34,484 - __main__ - INFO - Pass 4: Upgraded storage by ₱280.00, Remaining: ₱45,828.40
+2025-11-15 22:24:34,849 - __main__ - INFO - Pass 4: Upgraded ram by ₱280.00, Remaining: ₱45,548.40
+2025-11-15 22:24:35,193 - __main__ - INFO - Pass 4: Upgraded psu by ₱1,061.76, Remaining: ₱44,486.64
+2025-11-15 22:24:35,559 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱504.00, Remaining: ₱43,982.64
+2025-11-15 22:24:35,989 - __main__ - INFO - Pass 4: Upgraded cpu by ₱21,160.72, Remaining: ₱22,821.92
+2025-11-15 22:24:36,303 - __main__ - INFO - Pass 5: Upgraded case by ₱223.44, Remaining: ₱22,598.48
+2025-11-15 22:24:36,666 - __main__ - INFO - Pass 5: Upgraded storage by ₱280.00, Remaining: ₱22,318.48
+2025-11-15 22:24:36,941 - __main__ - INFO - Pass 5: Upgraded ram by ₱280.00, Remaining: ₱22,038.48
+2025-11-15 22:24:37,298 - __main__ - INFO - Pass 5: Upgraded psu by ₱954.24, Remaining: ₱21,084.24
+2025-11-15 22:24:37,707 - __main__ - INFO - Pass 5: Upgraded motherboard by ₱280.00, Remaining: ₱20,804.24
+2025-11-15 22:24:38,018 - __main__ - INFO - Pass 5: Upgraded cpu by ₱8,769.60, Remaining: ₱12,034.64
+2025-11-15 22:24:38,378 - __main__ - INFO - Pass 6: Upgraded case by ₱90.72, Remaining: ₱11,943.92
+2025-11-15 22:24:38,645 - __main__ - INFO - Pass 6: Upgraded storage by ₱336.00, Remaining: ₱11,607.92
+2025-11-15 22:24:38,990 - __main__ - INFO - Pass 6: Upgraded ram by ₱280.00, Remaining: ₱11,327.92
+2025-11-15 22:24:39,406 - __main__ - INFO - Pass 6: Upgraded psu by ₱1,232.00, Remaining: ₱10,095.92
+2025-11-15 22:24:39,697 - __main__ - INFO - Pass 6: Upgraded motherboard by ₱1,120.00, Remaining: ₱8,975.92
+2025-11-15 22:24:40,326 - __main__ - INFO - Pass 7: Upgraded case by ₱245.84, Remaining: ₱8,730.08
+2025-11-15 22:24:40,677 - __main__ - INFO - Pass 7: Upgraded storage by ₱224.00, Remaining: ₱8,506.08
+2025-11-15 22:24:41,093 - __main__ - INFO - Pass 7: Upgraded ram by ₱280.56, Remaining: ₱8,225.52
+2025-11-15 22:24:41,400 - __main__ - INFO - Pass 7: Upgraded psu by ₱1,232.00, Remaining: ₱6,993.52
+2025-11-15 22:24:41,767 - __main__ - INFO - Pass 7: Upgraded motherboard by ₱1,067.92, Remaining: ₱5,925.60
+2025-11-15 22:24:42,345 - __main__ - INFO - Pass 8: Upgraded case by ₱336.00, Remaining: ₱5,589.60
+2025-11-15 22:24:42,739 - __main__ - INFO - Pass 8: Upgraded storage by ₱280.00, Remaining: ₱5,309.60
+2025-11-15 22:24:43,061 - __main__ - INFO - Pass 8: Upgraded ram by ₱279.44, Remaining: ₱5,030.16
+2025-11-15 22:24:43,442 - __main__ - INFO - Pass 8: Upgraded psu by ₱2,240.00, Remaining: ₱2,790.16
+2025-11-15 22:24:43,691 - __main__ - INFO - Pass 8: Upgraded motherboard by ₱898.24, Remaining: ₱1,891.92
+2025-11-15 22:24:44,450 - __main__ - INFO - Pass 9: Upgraded case by ₱269.36, Remaining: ₱1,622.56
+2025-11-15 22:24:44,765 - __main__ - INFO - Pass 9: Upgraded storage by ₱250.88, Remaining: ₱1,371.68
+2025-11-15 22:24:45,167 - __main__ - INFO - Pass 9: Upgraded ram by ₱280.00, Remaining: ₱1,091.68
+2025-11-15 22:24:45,409 - __main__ - INFO - Pass 9: Upgraded motherboard by ₱907.76, Remaining: ₱183.92
+2025-11-15 22:24:45,754 - __main__ - INFO - Pass 9: Upgraded psu by ₱56.56, Remaining: ₱127.36
+2025-11-15 22:24:46,488 - __main__ - INFO - Pass 10: Upgraded case by ₱113.12, Remaining: ₱14.24
+2025-11-15 22:24:46,504 - __main__ - INFO - Premade build generated: 6 components, ₱99,985.76 (100.0% utilization)
+2025-11-15 22:24:46,504 - __main__ - INFO - Budget build generated: 6 components, ₱99,985.76
+2025-11-15 22:24:46,504 - __main__ - INFO - Generating premade build for ₱150,000 (target: 99% utilization)
+2025-11-15 22:24:49,898 - __main__ - INFO - Redistributing ₱94,156.80 to maximize budget use
+2025-11-15 22:24:50,285 - __main__ - INFO - Upgraded cpu: +₱6,085.52, Remaining: ₱88,071.28
+2025-11-15 22:24:50,537 - __main__ - INFO - Upgraded motherboard: +₱93.52, Remaining: ₱87,977.76
+2025-11-15 22:24:50,880 - __main__ - INFO - Upgraded ram: +₱56.00, Remaining: ₱87,921.76
+2025-11-15 22:24:51,303 - __main__ - INFO - Upgraded storage: +₱129.92, Remaining: ₱87,791.84
+2025-11-15 22:24:51,637 - __main__ - INFO - Upgraded psu: +₱560.00, Remaining: ₱87,231.84
+2025-11-15 22:24:51,998 - __main__ - INFO - Upgraded case: +₱5.04, Remaining: ₱87,226.80
+2025-11-15 22:24:51,998 - __main__ - INFO - Aggressively upgrading components with remaining ₱87,226.80
+2025-11-15 22:24:52,260 - __main__ - INFO - Pass 1: Upgraded case by ₱223.44, Remaining: ₱87,003.36
+2025-11-15 22:24:52,613 - __main__ - INFO - Pass 1: Upgraded storage by ₱425.04, Remaining: ₱86,578.32
+2025-11-15 22:24:53,014 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,048.88, Remaining: ₱85,529.44
+2025-11-15 22:24:53,344 - __main__ - INFO - Pass 1: Upgraded ram by ₱320.88, Remaining: ₱85,208.56
+2025-11-15 22:24:53,713 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱466.48, Remaining: ₱84,742.08
+2025-11-15 22:24:53,954 - __main__ - INFO - Pass 1: Upgraded cpu by ₱62,832.00, Remaining: ₱21,910.08
+2025-11-15 22:24:54,300 - __main__ - INFO - Pass 2: Upgraded case by ₱90.72, Remaining: ₱21,819.36
+2025-11-15 22:24:54,729 - __main__ - INFO - Pass 2: Upgraded storage by ₱172.48, Remaining: ₱21,646.88
+2025-11-15 22:24:55,069 - __main__ - INFO - Pass 2: Upgraded ram by ₱183.12, Remaining: ₱21,463.76
+2025-11-15 22:24:55,710 - __main__ - INFO - Pass 2: Upgraded psu by ₱756.00, Remaining: ₱20,707.76
+2025-11-15 22:24:55,978 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱1,120.00, Remaining: ₱19,587.76
+2025-11-15 22:24:56,746 - __main__ - INFO - Pass 3: Upgraded case by ₱245.84, Remaining: ₱19,341.92
+2025-11-15 22:24:57,059 - __main__ - INFO - Pass 3: Upgraded storage by ₱353.92, Remaining: ₱18,988.00
+2025-11-15 22:24:57,415 - __main__ - INFO - Pass 3: Upgraded ram by ₱392.00, Remaining: ₱18,596.00
+2025-11-15 22:24:57,705 - __main__ - INFO - Pass 3: Upgraded psu by ₱950.32, Remaining: ₱17,645.68
+2025-11-15 22:24:58,048 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱1,067.92, Remaining: ₱16,577.76
+2025-11-15 22:24:58,800 - __main__ - INFO - Pass 4: Upgraded case by ₱336.00, Remaining: ₱16,241.76
+2025-11-15 22:24:59,162 - __main__ - INFO - Pass 4: Upgraded storage by ₱206.08, Remaining: ₱16,035.68
+2025-11-15 22:24:59,440 - __main__ - INFO - Pass 4: Upgraded ram by ₱194.88, Remaining: ₱15,840.80
+2025-11-15 22:24:59,797 - __main__ - INFO - Pass 4: Upgraded psu by ₱1,270.64, Remaining: ₱14,570.16
+2025-11-15 22:25:00,229 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱898.24, Remaining: ₱13,671.92
+2025-11-15 22:25:00,933 - __main__ - INFO - Pass 5: Upgraded case by ₱269.36, Remaining: ₱13,402.56
+2025-11-15 22:25:01,217 - __main__ - INFO - Pass 5: Upgraded storage by ₱448.00, Remaining: ₱12,954.56
+2025-11-15 22:25:01,599 - __main__ - INFO - Pass 5: Upgraded ram by ₱351.68, Remaining: ₱12,602.88
+2025-11-15 22:25:02,015 - __main__ - INFO - Pass 5: Upgraded psu by ₱1,078.00, Remaining: ₱11,524.88
+2025-11-15 22:25:02,362 - __main__ - INFO - Pass 5: Upgraded motherboard by ₱907.76, Remaining: ₱10,617.12
+2025-11-15 22:25:03,067 - __main__ - INFO - Pass 6: Upgraded case by ₱341.60, Remaining: ₱10,275.52
+2025-11-15 22:25:03,460 - __main__ - INFO - Pass 6: Upgraded storage by ₱392.00, Remaining: ₱9,883.52
+2025-11-15 22:25:03,884 - __main__ - INFO - Pass 6: Upgraded ram by ₱267.12, Remaining: ₱9,616.40
+2025-11-15 22:25:04,235 - __main__ - INFO - Pass 6: Upgraded psu by ₱1,908.48, Remaining: ₱7,707.92
+2025-11-15 22:25:04,621 - __main__ - INFO - Pass 6: Upgraded motherboard by ₱1,606.08, Remaining: ₱6,101.84
+2025-11-15 22:25:05,358 - __main__ - INFO - Pass 7: Upgraded case by ₱173.04, Remaining: ₱5,928.80
+2025-11-15 22:25:05,844 - __main__ - INFO - Pass 7: Upgraded storage by ₱280.56, Remaining: ₱5,648.24
+2025-11-15 22:25:06,470 - __main__ - INFO - Pass 7: Upgraded ram by ₱356.16, Remaining: ₱5,292.08
+2025-11-15 22:25:06,882 - __main__ - INFO - Pass 7: Upgraded psu by ₱3,878.00, Remaining: ₱1,414.08
+2025-11-15 22:25:07,177 - __main__ - INFO - Pass 7: Upgraded motherboard by ₱1,120.00, Remaining: ₱294.08
+2025-11-15 22:25:08,023 - __main__ - INFO - Pass 8: Upgraded case by ₱279.44, Remaining: ₱14.64
+2025-11-15 22:25:08,023 - __main__ - INFO - Premade build generated: 6 components, ₱149,985.36 (100.0% utilization)
+2025-11-15 22:25:08,023 - __main__ - INFO - Balanced build generated: 6 components, ₱149,985.36
+2025-11-15 22:25:08,023 - __main__ - INFO - Premium build generated: 6 components, ₱149,985.36
+2025-11-15 22:25:08,023 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_count=6, premium_count=6, budget_feasible=True
+2025-11-15 22:25:08,060 - __main__ - INFO - Trying balanced build: 6 components
+2025-11-15 22:25:18,927 - __main__ - INFO - Request processed in 57.49s
+2025-11-15 22:25:18,942 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 22:25:18] "POST /generate HTTP/1.1" 200 -
+2025-11-15 22:41:50,037 - __main__ - INFO - Processing request: provide pc setup under 145k budget... (Thread: 3)
+2025-11-15 22:41:50,038 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 145k budget', 'component_type': None, 'brand': None, 'model_keywords': ['145k'], 'price_constraints': {'max_price': 145000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 22:41:50,039 - __main__ - INFO - Budget build generated: 6 components, ₱99,985.76
+2025-11-15 22:41:50,040 - __main__ - INFO - Balanced build generated: 6 components, ₱149,985.36
+2025-11-15 22:41:50,041 - __main__ - INFO - Premium build generated: 6 components, ₱149,985.36
+2025-11-15 22:41:50,041 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_count=6, premium_count=6, budget_feasible=True
+2025-11-15 22:41:50,042 - __main__ - INFO - Trying balanced build: 6 components
+2025-11-15 22:42:01,071 - __main__ - INFO - Request processed in 11.03s
+2025-11-15 22:42:01,071 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 22:42:01] "POST /generate HTTP/1.1" 200 -
+2025-11-15 22:44:20,587 - __main__ - INFO - Processing request: provide pc setup under 45k budget... (Thread: 3)
+2025-11-15 22:44:20,588 - __main__ - INFO - Parsed query: {'original_query': 'provide pc setup under 45k budget', 'component_type': None, 'brand': None, 'model_keywords': ['45k'], 'price_constraints': {'max_price': 45000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-15 22:44:20,589 - __main__ - INFO - Generating premade build for ₱30,000 (target: 99% utilization)
+2025-11-15 22:44:23,579 - __main__ - INFO - Redistributing ₱15,527.36 to maximize budget use
+2025-11-15 22:44:24,002 - __main__ - INFO - Upgraded cpu: +₱172.48, Remaining: ₱15,354.88
+2025-11-15 22:44:24,244 - __main__ - INFO - Upgraded storage: +₱129.92, Remaining: ₱15,224.96
+2025-11-15 22:44:24,504 - __main__ - INFO - Upgraded ram: +₱112.00, Remaining: ₱15,112.96
+2025-11-15 22:44:24,810 - __main__ - INFO - Upgraded case: +₱60.48, Remaining: ₱15,052.48
+2025-11-15 22:44:24,810 - __main__ - INFO - Aggressively upgrading components with remaining ₱15,052.48
+2025-11-15 22:44:25,132 - __main__ - INFO - Pass 1: Upgraded case by ₱134.96, Remaining: ₱14,917.52
+2025-11-15 22:44:25,545 - __main__ - INFO - Pass 1: Upgraded storage by ₱206.08, Remaining: ₱14,711.44
+2025-11-15 22:44:25,794 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,960.00, Remaining: ₱12,751.44
+2025-11-15 22:44:26,044 - __main__ - INFO - Pass 1: Upgraded ram by ₱224.00, Remaining: ₱12,527.44
+2025-11-15 22:44:26,325 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱2,524.48, Remaining: ₱10,002.96
+2025-11-15 22:44:26,621 - __main__ - INFO - Pass 1: Upgraded cpu by ₱387.52, Remaining: ₱9,615.44
+2025-11-15 22:44:27,004 - __main__ - INFO - Pass 2: Upgraded case by ₱100.24, Remaining: ₱9,515.20
+2025-11-15 22:44:27,266 - __main__ - INFO - Pass 2: Upgraded storage by ₱224.00, Remaining: ₱9,291.20
+2025-11-15 22:44:27,528 - __main__ - INFO - Pass 2: Upgraded ram by ₱224.00, Remaining: ₱9,067.20
+2025-11-15 22:44:27,814 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,390.48, Remaining: ₱7,676.72
+2025-11-15 22:44:28,108 - __main__ - INFO - Pass 2: Upgraded cpu by ₱561.12, Remaining: ₱7,115.60
+2025-11-15 22:44:28,519 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱1,363.04, Remaining: ₱5,752.56
+2025-11-15 22:44:28,770 - __main__ - INFO - Pass 3: Upgraded case by ₱89.04, Remaining: ₱5,663.52
+2025-11-15 22:44:29,012 - __main__ - INFO - Pass 3: Upgraded storage by ₱280.00, Remaining: ₱5,383.52
+2025-11-15 22:44:29,288 - __main__ - INFO - Pass 3: Upgraded ram by ₱280.00, Remaining: ₱5,103.52
+2025-11-15 22:44:29,622 - __main__ - INFO - Pass 3: Upgraded cpu by ₱554.40, Remaining: ₱4,549.12
+2025-11-15 22:44:30,024 - __main__ - INFO - Pass 3: Upgraded psu by ₱1,127.28, Remaining: ₱3,421.84
+2025-11-15 22:44:30,301 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱826.56, Remaining: ₱2,595.28
+2025-11-15 22:44:30,531 - __main__ - INFO - Pass 4: Upgraded case by ₱89.60, Remaining: ₱2,505.68
+2025-11-15 22:44:30,823 - __main__ - INFO - Pass 4: Upgraded storage by ₱224.00, Remaining: ₱2,281.68
+2025-11-15 22:44:31,127 - __main__ - INFO - Pass 4: Upgraded ram by ₱280.00, Remaining: ₱2,001.68
+2025-11-15 22:44:31,515 - __main__ - INFO - Pass 4: Upgraded cpu by ₱562.80, Remaining: ₱1,438.88
+2025-11-15 22:44:31,763 - __main__ - INFO - Pass 4: Upgraded psu by ₱939.12, Remaining: ₱499.76
+2025-11-15 22:44:32,033 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱499.52, Remaining: ₱0.24
+2025-11-15 22:44:32,033 - __main__ - INFO - Premade build generated: 6 components, ₱29,999.76 (100.0% utilization)
+2025-11-15 22:44:32,033 - __main__ - INFO - Budget build generated: 6 components, ₱29,999.76
+2025-11-15 22:44:32,033 - __main__ - INFO - Generating premade build for ₱45,000 (target: 99% utilization)
+2025-11-15 22:44:35,000 - __main__ - INFO - Redistributing ₱24,909.44 to maximize budget use
+2025-11-15 22:44:35,297 - __main__ - INFO - Upgraded cpu: +₱138.88, Remaining: ₱24,770.56
+2025-11-15 22:44:35,625 - __main__ - INFO - Upgraded ram: +₱122.64, Remaining: ₱24,647.92
+2025-11-15 22:44:36,022 - __main__ - INFO - Upgraded storage: +₱167.44, Remaining: ₱24,480.48
+2025-11-15 22:44:36,300 - __main__ - INFO - Upgraded case: +₱63.28, Remaining: ₱24,417.20
+2025-11-15 22:44:36,548 - __main__ - INFO - Upgraded psu: +₱671.44, Remaining: ₱23,745.76
+2025-11-15 22:44:36,548 - __main__ - INFO - Aggressively upgrading components with remaining ₱23,745.76
+2025-11-15 22:44:36,849 - __main__ - INFO - Pass 1: Upgraded case by ₱139.44, Remaining: ₱23,606.32
+2025-11-15 22:44:37,177 - __main__ - INFO - Pass 1: Upgraded storage by ₱224.00, Remaining: ₱23,382.32
+2025-11-15 22:44:37,572 - __main__ - INFO - Pass 1: Upgraded ram by ₱325.36, Remaining: ₱23,056.96
+2025-11-15 22:44:37,852 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,288.56, Remaining: ₱21,768.40
+2025-11-15 22:44:38,113 - __main__ - INFO - Pass 1: Upgraded cpu by ₱421.12, Remaining: ₱21,347.28
+2025-11-15 22:44:38,385 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱1,414.56, Remaining: ₱19,932.72
+2025-11-15 22:44:38,710 - __main__ - INFO - Pass 2: Upgraded case by ₱112.56, Remaining: ₱19,820.16
+2025-11-15 22:44:39,104 - __main__ - INFO - Pass 2: Upgraded storage by ₱168.00, Remaining: ₱19,652.16
+2025-11-15 22:44:39,374 - __main__ - INFO - Pass 2: Upgraded ram by ₱280.56, Remaining: ₱19,371.60
+2025-11-15 22:44:39,647 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,114.96, Remaining: ₱18,256.64
+2025-11-15 22:44:39,923 - __main__ - INFO - Pass 2: Upgraded cpu by ₱623.84, Remaining: ₱17,632.80
+2025-11-15 22:44:40,243 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱1,120.00, Remaining: ₱16,512.80
+2025-11-15 22:44:40,644 - __main__ - INFO - Pass 3: Upgraded case by ₱128.24, Remaining: ₱16,384.56
+2025-11-15 22:44:40,919 - __main__ - INFO - Pass 3: Upgraded storage by ₱168.56, Remaining: ₱16,216.00
+2025-11-15 22:44:41,167 - __main__ - INFO - Pass 3: Upgraded ram by ₱306.88, Remaining: ₱15,909.12
+2025-11-15 22:44:41,459 - __main__ - INFO - Pass 3: Upgraded psu by ₱1,120.00, Remaining: ₱14,789.12
+2025-11-15 22:44:41,775 - __main__ - INFO - Pass 3: Upgraded cpu by ₱496.16, Remaining: ₱14,292.96
+2025-11-15 22:44:42,192 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱571.20, Remaining: ₱13,721.76
+2025-11-15 22:44:42,466 - __main__ - INFO - Pass 4: Upgraded case by ₱56.00, Remaining: ₱13,665.76
+2025-11-15 22:44:42,729 - __main__ - INFO - Pass 4: Upgraded storage by ₱223.44, Remaining: ₱13,442.32
+2025-11-15 22:44:43,031 - __main__ - INFO - Pass 4: Upgraded ram by ₱308.00, Remaining: ₱13,134.32
+2025-11-15 22:44:43,330 - __main__ - INFO - Pass 4: Upgraded psu by ₱1,053.92, Remaining: ₱12,080.40
+2025-11-15 22:44:43,719 - __main__ - INFO - Pass 4: Upgraded cpu by ₱598.08, Remaining: ₱11,482.32
+2025-11-15 22:44:43,983 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱548.80, Remaining: ₱10,933.52
+2025-11-15 22:44:44,249 - __main__ - INFO - Pass 5: Upgraded case by ₱141.12, Remaining: ₱10,792.40
+2025-11-15 22:44:44,548 - __main__ - INFO - Pass 5: Upgraded storage by ₱180.88, Remaining: ₱10,611.52
+2025-11-15 22:44:44,880 - __main__ - INFO - Pass 5: Upgraded ram by ₱280.00, Remaining: ₱10,331.52
+2025-11-15 22:44:45,287 - __main__ - INFO - Pass 5: Upgraded cpu by ₱680.40, Remaining: ₱9,651.12
+2025-11-15 22:44:45,534 - __main__ - INFO - Pass 5: Upgraded psu by ₱756.00, Remaining: ₱8,895.12
+2025-11-15 22:44:45,789 - __main__ - INFO - Pass 5: Upgraded motherboard by ₱560.00, Remaining: ₱8,335.12
+2025-11-15 22:44:46,081 - __main__ - INFO - Pass 6: Upgraded case by ₱139.44, Remaining: ₱8,195.68
+2025-11-15 22:44:46,400 - __main__ - INFO - Pass 6: Upgraded storage by ₱215.04, Remaining: ₱7,980.64
+2025-11-15 22:44:46,809 - __main__ - INFO - Pass 6: Upgraded ram by ₱229.60, Remaining: ₱7,751.04
+2025-11-15 22:44:47,068 - __main__ - INFO - Pass 6: Upgraded cpu by ₱961.52, Remaining: ₱6,789.52
+2025-11-15 22:44:47,326 - __main__ - INFO - Pass 6: Upgraded psu by ₱950.32, Remaining: ₱5,839.20
+2025-11-15 22:44:47,615 - __main__ - INFO - Pass 6: Upgraded motherboard by ₱560.00, Remaining: ₱5,279.20
+2025-11-15 22:44:47,954 - __main__ - INFO - Pass 7: Upgraded case by ₱168.00, Remaining: ₱5,111.20
+2025-11-15 22:44:48,377 - __main__ - INFO - Pass 7: Upgraded storage by ₱219.52, Remaining: ₱4,891.68
+2025-11-15 22:44:48,636 - __main__ - INFO - Pass 7: Upgraded ram by ₱162.96, Remaining: ₱4,728.72
+2025-11-15 22:44:48,911 - __main__ - INFO - Pass 7: Upgraded cpu by ₱560.00, Remaining: ₱4,168.72
+2025-11-15 22:44:49,185 - __main__ - INFO - Pass 7: Upgraded psu by ₱1,270.64, Remaining: ₱2,898.08
+2025-11-15 22:44:49,521 - __main__ - INFO - Pass 7: Upgraded motherboard by ₱560.00, Remaining: ₱2,338.08
+2025-11-15 22:44:49,929 - __main__ - INFO - Pass 8: Upgraded case by ₱112.00, Remaining: ₱2,226.08
+2025-11-15 22:44:50,185 - __main__ - INFO - Pass 8: Upgraded storage by ₱235.76, Remaining: ₱1,990.32
+2025-11-15 22:44:50,457 - __main__ - INFO - Pass 8: Upgraded ram by ₱168.00, Remaining: ₱1,822.32
+2025-11-15 22:44:50,735 - __main__ - INFO - Pass 8: Upgraded cpu by ₱952.00, Remaining: ₱870.32
+2025-11-15 22:44:51,061 - __main__ - INFO - Pass 8: Upgraded motherboard by ₱704.48, Remaining: ₱165.84
+2025-11-15 22:44:51,476 - __main__ - INFO - Pass 8: Upgraded psu by ₱132.16, Remaining: ₱33.68
+2025-11-15 22:44:51,476 - __main__ - INFO - Premade build generated: 6 components, ₱44,966.32 (99.9% utilization)
+2025-11-15 22:44:51,476 - __main__ - INFO - Balanced build generated: 6 components, ₱44,966.32
+2025-11-15 22:44:51,476 - __main__ - INFO - Generating premade build for ₱50,000 (target: 99% utilization)
+2025-11-15 22:44:54,416 - __main__ - INFO - Redistributing ₱27,846.40 to maximize budget use
+2025-11-15 22:44:54,672 - __main__ - INFO - Upgraded cpu: +₱50.40, Remaining: ₱27,796.00
+2025-11-15 22:44:54,920 - __main__ - INFO - Upgraded ram: +₱168.00, Remaining: ₱27,628.00
+2025-11-15 22:44:55,234 - __main__ - INFO - Upgraded storage: +₱110.88, Remaining: ₱27,517.12
+2025-11-15 22:44:55,549 - __main__ - INFO - Upgraded case: +₱51.52, Remaining: ₱27,465.60
+2025-11-15 22:44:55,923 - __main__ - INFO - Upgraded motherboard: +₱836.08, Remaining: ₱26,629.52
+2025-11-15 22:44:56,187 - __main__ - INFO - Upgraded psu: +₱699.44, Remaining: ₱25,930.08
+2025-11-15 22:44:56,187 - __main__ - INFO - Aggressively upgrading components with remaining ₱25,930.08
+2025-11-15 22:44:56,439 - __main__ - INFO - Pass 1: Upgraded case by ₱114.80, Remaining: ₱25,815.28
+2025-11-15 22:44:56,720 - __main__ - INFO - Pass 1: Upgraded storage by ₱169.12, Remaining: ₱25,646.16
+2025-11-15 22:44:57,020 - __main__ - INFO - Pass 1: Upgraded ram by ₱249.76, Remaining: ₱25,396.40
+2025-11-15 22:44:57,414 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,391.04, Remaining: ₱24,005.36
+2025-11-15 22:44:57,671 - __main__ - INFO - Pass 1: Upgraded cpu by ₱623.84, Remaining: ₱23,381.52
+2025-11-15 22:44:57,930 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱1,120.00, Remaining: ₱22,261.52
+2025-11-15 22:44:58,220 - __main__ - INFO - Pass 2: Upgraded case by ₱108.08, Remaining: ₱22,153.44
+2025-11-15 22:44:58,541 - __main__ - INFO - Pass 2: Upgraded storage by ₱168.56, Remaining: ₱21,984.88
+2025-11-15 22:44:58,931 - __main__ - INFO - Pass 2: Upgraded ram by ₱306.88, Remaining: ₱21,678.00
+2025-11-15 22:44:59,172 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,127.28, Remaining: ₱20,550.72
+2025-11-15 22:44:59,456 - __main__ - INFO - Pass 2: Upgraded cpu by ₱496.16, Remaining: ₱20,054.56
+2025-11-15 22:44:59,738 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱571.20, Remaining: ₱19,483.36
+2025-11-15 22:45:00,079 - __main__ - INFO - Pass 3: Upgraded case by ₱117.60, Remaining: ₱19,365.76
+2025-11-15 22:45:00,500 - __main__ - INFO - Pass 3: Upgraded storage by ₱223.44, Remaining: ₱19,142.32
+2025-11-15 22:45:00,755 - __main__ - INFO - Pass 3: Upgraded ram by ₱338.80, Remaining: ₱18,803.52
+2025-11-15 22:45:01,023 - __main__ - INFO - Pass 3: Upgraded psu by ₱939.12, Remaining: ₱17,864.40
+2025-11-15 22:45:01,304 - __main__ - INFO - Pass 3: Upgraded cpu by ₱598.08, Remaining: ₱17,266.32
+2025-11-15 22:45:01,616 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱548.80, Remaining: ₱16,717.52
+2025-11-15 22:45:02,028 - __main__ - INFO - Pass 4: Upgraded case by ₱56.00, Remaining: ₱16,661.52
+2025-11-15 22:45:02,306 - __main__ - INFO - Pass 4: Upgraded storage by ₱180.88, Remaining: ₱16,480.64
+2025-11-15 22:45:02,557 - __main__ - INFO - Pass 4: Upgraded ram by ₱224.56, Remaining: ₱16,256.08
+2025-11-15 22:45:02,855 - __main__ - INFO - Pass 4: Upgraded psu by ₱743.12, Remaining: ₱15,512.96
+2025-11-15 22:45:03,176 - __main__ - INFO - Pass 4: Upgraded cpu by ₱680.40, Remaining: ₱14,832.56
+2025-11-15 22:45:03,580 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱560.00, Remaining: ₱14,272.56
+2025-11-15 22:45:03,843 - __main__ - INFO - Pass 5: Upgraded case by ₱141.12, Remaining: ₱14,131.44
+2025-11-15 22:45:04,107 - __main__ - INFO - Pass 5: Upgraded storage by ₱215.04, Remaining: ₱13,916.40
+2025-11-15 22:45:04,408 - __main__ - INFO - Pass 5: Upgraded ram by ₱279.44, Remaining: ₱13,636.96
+2025-11-15 22:45:04,703 - __main__ - INFO - Pass 5: Upgraded psu by ₱1,061.76, Remaining: ₱12,575.20
+2025-11-15 22:45:05,115 - __main__ - INFO - Pass 5: Upgraded cpu by ₱961.52, Remaining: ₱11,613.68
+2025-11-15 22:45:05,398 - __main__ - INFO - Pass 5: Upgraded motherboard by ₱560.00, Remaining: ₱11,053.68
+2025-11-15 22:45:05,656 - __main__ - INFO - Pass 6: Upgraded case by ₱139.44, Remaining: ₱10,914.24
+2025-11-15 22:45:05,929 - __main__ - INFO - Pass 6: Upgraded storage by ₱219.52, Remaining: ₱10,694.72
+2025-11-15 22:45:06,247 - __main__ - INFO - Pass 6: Upgraded ram by ₱151.20, Remaining: ₱10,543.52
+2025-11-15 22:45:06,652 - __main__ - INFO - Pass 6: Upgraded psu by ₱954.24, Remaining: ₱9,589.28
+2025-11-15 22:45:06,903 - __main__ - INFO - Pass 6: Upgraded cpu by ₱560.00, Remaining: ₱9,029.28
+2025-11-15 22:45:07,155 - __main__ - INFO - Pass 6: Upgraded motherboard by ₱560.00, Remaining: ₱8,469.28
+2025-11-15 22:45:07,442 - __main__ - INFO - Pass 7: Upgraded case by ₱168.00, Remaining: ₱8,301.28
+2025-11-15 22:45:07,750 - __main__ - INFO - Pass 7: Upgraded storage by ₱235.76, Remaining: ₱8,065.52
+2025-11-15 22:45:08,135 - __main__ - INFO - Pass 7: Upgraded ram by ₱241.36, Remaining: ₱7,824.16
+2025-11-15 22:45:08,394 - __main__ - INFO - Pass 7: Upgraded cpu by ₱952.00, Remaining: ₱6,872.16
+2025-11-15 22:45:08,640 - __main__ - INFO - Pass 7: Upgraded psu by ₱1,232.00, Remaining: ₱5,640.16
+2025-11-15 22:45:08,937 - __main__ - INFO - Pass 7: Upgraded motherboard by ₱1,120.00, Remaining: ₱4,520.16
+2025-11-15 22:45:09,286 - __main__ - INFO - Pass 8: Upgraded case by ₱112.00, Remaining: ₱4,408.16
+2025-11-15 22:45:09,709 - __main__ - INFO - Pass 8: Upgraded storage by ₱298.48, Remaining: ₱4,109.68
+2025-11-15 22:45:09,986 - __main__ - INFO - Pass 8: Upgraded ram by ₱256.48, Remaining: ₱3,853.20
+2025-11-15 22:45:10,227 - __main__ - INFO - Pass 8: Upgraded cpu by ₱1,005.76, Remaining: ₱2,847.44
+2025-11-15 22:45:10,517 - __main__ - INFO - Pass 8: Upgraded psu by ₱1,232.00, Remaining: ₱1,615.44
+2025-11-15 22:45:10,825 - __main__ - INFO - Pass 8: Upgraded motherboard by ₱1,067.92, Remaining: ₱547.52
+2025-11-15 22:45:11,249 - __main__ - INFO - Pass 9: Upgraded case by ₱223.44, Remaining: ₱324.08
+2025-11-15 22:45:11,530 - __main__ - INFO - Pass 9: Upgraded storage by ₱315.84, Remaining: ₱8.24
+2025-11-15 22:45:11,530 - __main__ - INFO - Premade build generated: 6 components, ₱49,991.76 (100.0% utilization)
+2025-11-15 22:45:11,530 - __main__ - INFO - Premium build generated: 6 components, ₱49,991.76
+2025-11-15 22:45:11,546 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_count=6, premium_count=6, budget_feasible=True
+2025-11-15 22:45:11,546 - __main__ - INFO - Trying balanced build: 6 components
+2025-11-15 22:45:21,034 - __main__ - INFO - Request processed in 60.45s
+2025-11-15 22:45:21,034 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 22:45:21] "POST /generate HTTP/1.1" 200 -
+2025-11-15 23:06:15,615 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:06:15] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-15 23:06:17,178 - __main__ - ERROR - Alternatives error: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+2025-11-15 23:06:17,178 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:06:17] "[35m[1mPOST /alternatives HTTP/1.1[0m" 500 -
+2025-11-15 23:06:20,604 - __main__ - ERROR - Alternatives error: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+2025-11-15 23:06:20,604 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:06:20] "[35m[1mPOST /alternatives HTTP/1.1[0m" 500 -
+2025-11-15 23:07:21,567 - __main__ - INFO - Database connection pool created successfully
+2025-11-15 23:07:21,653 - __main__ - INFO - Loading primary AI model...
+2025-11-15 23:07:47,879 - __main__ - INFO - Primary model loaded successfully!
+2025-11-15 23:07:47,879 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-15 23:07:47,895 - __main__ - INFO - Model Status: Loaded
+2025-11-15 23:07:47,895 - __main__ - INFO - Database Status: Connected
+2025-11-15 23:07:47,895 - __main__ - INFO - Debug Mode: False
+2025-11-15 23:07:48,394 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-15 23:07:48,394 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 23:09:32,023 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:09:32] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-15 23:09:33,277 - __main__ - ERROR - Alternatives error: unsupported operand type(s) for -: 'float' and 'decimal.Decimal'
+2025-11-15 23:09:33,278 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:09:33] "[35m[1mPOST /alternatives HTTP/1.1[0m" 500 -
+2025-11-15 23:13:17,119 - __main__ - INFO - Database connection pool created successfully
+2025-11-15 23:13:17,119 - __main__ - INFO - Loading primary AI model...
+2025-11-15 23:13:24,624 - __main__ - INFO - Primary model loaded successfully!
+2025-11-15 23:13:24,624 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-15 23:13:24,624 - __main__ - INFO - Model Status: Loaded
+2025-11-15 23:13:24,624 - __main__ - INFO - Database Status: Connected
+2025-11-15 23:13:24,624 - __main__ - INFO - Debug Mode: False
+2025-11-15 23:13:24,653 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-15 23:13:24,656 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-15 23:14:37,739 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:14:37] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-15 23:14:39,017 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:14:39] "POST /alternatives HTTP/1.1" 200 -
+2025-11-15 23:14:43,765 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:14:43] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-15 23:14:44,999 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:14:44] "POST /alternatives HTTP/1.1" 200 -
+2025-11-15 23:14:55,277 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:14:55] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-15 23:14:56,553 - werkzeug - INFO - 127.0.0.1 - - [15/Nov/2025 23:14:56] "POST /alternatives HTTP/1.1" 200 -
+2025-11-16 22:20:06,154 - __main__ - INFO - Database connection pool created successfully
+2025-11-16 22:20:06,185 - __main__ - INFO - Loading primary AI model...
+2025-11-16 22:20:34,594 - __main__ - INFO - Primary model loaded successfully!
+2025-11-16 22:20:34,610 - __main__ - INFO - Starting Enhanced PC Builder AI Assistant on port 5000
+2025-11-16 22:20:34,610 - __main__ - INFO - Model Status: Loaded
+2025-11-16 22:20:34,610 - __main__ - INFO - Database Status: Connected
+2025-11-16 22:20:34,618 - __main__ - INFO - Debug Mode: False
+2025-11-16 22:20:34,968 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.47:5000
+2025-11-16 22:20:35,004 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-16 22:28:49,044 - __main__ - INFO - Processing request: PC BUILD UNDER 35k budget... (Thread: 4)
+2025-11-16 22:28:49,052 - __main__ - INFO - Parsed query: {'original_query': 'PC BUILD UNDER 35k budget', 'component_type': None, 'brand': None, 'model_keywords': ['35k'], 'price_constraints': {'max_price': 35000.0}, 'intent': 'build', 'performance_needs': [], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-16 22:28:49,056 - __main__ - INFO - Generating premade build for ₱25,000 (target: 99% utilization)
+2025-11-16 22:28:53,333 - __main__ - INFO - Redistributing ₱12,541.12 to maximize budget use
+2025-11-16 22:28:53,692 - __main__ - INFO - Upgraded cpu: +₱150.64, Remaining: ₱12,390.48
+2025-11-16 22:28:54,054 - __main__ - INFO - Upgraded storage: +₱112.00, Remaining: ₱12,278.48
+2025-11-16 22:28:54,323 - __main__ - INFO - Upgraded ram: +₱112.00, Remaining: ₱12,166.48
+2025-11-16 22:28:54,860 - __main__ - INFO - Upgraded case: +₱60.48, Remaining: ₱12,106.00
+2025-11-16 22:28:55,186 - __main__ - INFO - Upgraded motherboard: +₱288.96, Remaining: ₱11,817.04
+2025-11-16 22:28:55,186 - __main__ - INFO - Aggressively upgrading components with remaining ₱11,817.04
+2025-11-16 22:28:55,575 - __main__ - INFO - Pass 1: Upgraded case by ₱134.96, Remaining: ₱11,682.08
+2025-11-16 22:28:55,927 - __main__ - INFO - Pass 1: Upgraded storage by ₱278.88, Remaining: ₱11,403.20
+2025-11-16 22:28:56,205 - __main__ - INFO - Pass 1: Upgraded psu by ₱2,408.00, Remaining: ₱8,995.20
+2025-11-16 22:28:56,470 - __main__ - INFO - Pass 1: Upgraded ram by ₱224.00, Remaining: ₱8,771.20
+2025-11-16 22:28:56,805 - __main__ - INFO - Pass 1: Upgraded cpu by ₱559.44, Remaining: ₱8,211.76
+2025-11-16 22:28:57,159 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱2,884.56, Remaining: ₱5,327.20
+2025-11-16 22:28:57,536 - __main__ - INFO - Pass 2: Upgraded case by ₱100.24, Remaining: ₱5,226.96
+2025-11-16 22:28:57,790 - __main__ - INFO - Pass 2: Upgraded storage by ₱225.68, Remaining: ₱5,001.28
+2025-11-16 22:28:58,086 - __main__ - INFO - Pass 2: Upgraded ram by ₱224.56, Remaining: ₱4,776.72
+2025-11-16 22:28:58,421 - __main__ - INFO - Pass 2: Upgraded cpu by ₱538.16, Remaining: ₱4,238.56
+2025-11-16 22:28:58,774 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,390.48, Remaining: ₱2,848.08
+2025-11-16 22:28:59,137 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱1,401.68, Remaining: ₱1,446.40
+2025-11-16 22:28:59,391 - __main__ - INFO - Pass 3: Upgraded case by ₱89.04, Remaining: ₱1,357.36
+2025-11-16 22:28:59,668 - __main__ - INFO - Pass 3: Upgraded storage by ₱272.72, Remaining: ₱1,084.64
+2025-11-16 22:28:59,987 - __main__ - INFO - Pass 3: Upgraded ram by ₱305.20, Remaining: ₱779.44
+2025-11-16 22:29:00,342 - __main__ - INFO - Pass 3: Upgraded cpu by ₱582.40, Remaining: ₱197.04
+2025-11-16 22:29:00,696 - __main__ - INFO - Pass 3: Upgraded psu by ₱150.64, Remaining: ₱46.40
+2025-11-16 22:29:00,696 - __main__ - INFO - Premade build generated: 6 components, ₱24,953.60 (99.8% utilization)
+2025-11-16 22:29:00,697 - __main__ - INFO - Budget build generated: 6 components, ₱24,953.60
+2025-11-16 22:29:00,698 - __main__ - INFO - Generating premade build for ₱35,000 (target: 99% utilization)
+2025-11-16 22:29:03,794 - __main__ - INFO - Redistributing ₱19,054.00 to maximize budget use
+2025-11-16 22:29:04,065 - __main__ - INFO - Upgraded cpu: +₱246.40, Remaining: ₱18,807.60
+2025-11-16 22:29:04,356 - __main__ - INFO - Upgraded storage: +₱57.12, Remaining: ₱18,750.48
+2025-11-16 22:29:04,673 - __main__ - INFO - Upgraded ram: +₱112.00, Remaining: ₱18,638.48
+2025-11-16 22:29:05,034 - __main__ - INFO - Upgraded psu: +₱672.00, Remaining: ₱17,966.48
+2025-11-16 22:29:05,388 - __main__ - INFO - Upgraded case: +₱55.44, Remaining: ₱17,911.04
+2025-11-16 22:29:05,646 - __main__ - INFO - Upgraded motherboard: +₱909.44, Remaining: ₱17,001.60
+2025-11-16 22:29:05,646 - __main__ - INFO - Aggressively upgrading components with remaining ₱17,001.60
+2025-11-16 22:29:05,943 - __main__ - INFO - Pass 1: Upgraded case by ₱168.56, Remaining: ₱16,833.04
+2025-11-16 22:29:06,272 - __main__ - INFO - Pass 1: Upgraded storage by ₱224.00, Remaining: ₱16,609.04
+2025-11-16 22:29:06,633 - __main__ - INFO - Pass 1: Upgraded ram by ₱224.00, Remaining: ₱16,385.04
+2025-11-16 22:29:06,970 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,374.80, Remaining: ₱15,010.24
+2025-11-16 22:29:07,230 - __main__ - INFO - Pass 1: Upgraded cpu by ₱532.56, Remaining: ₱14,477.68
+2025-11-16 22:29:07,492 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱1,648.08, Remaining: ₱12,829.60
+2025-11-16 22:29:07,810 - __main__ - INFO - Pass 2: Upgraded case by ₱114.80, Remaining: ₱12,714.80
+2025-11-16 22:29:08,187 - __main__ - INFO - Pass 2: Upgraded storage by ₱280.00, Remaining: ₱12,434.80
+2025-11-16 22:29:08,523 - __main__ - INFO - Pass 2: Upgraded ram by ₱280.00, Remaining: ₱12,154.80
+2025-11-16 22:29:08,768 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,312.64, Remaining: ₱10,842.16
+2025-11-16 22:29:09,027 - __main__ - INFO - Pass 2: Upgraded cpu by ₱363.44, Remaining: ₱10,478.72
+2025-11-16 22:29:09,331 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱896.00, Remaining: ₱9,582.72
+2025-11-16 22:29:09,686 - __main__ - INFO - Pass 3: Upgraded case by ₱108.08, Remaining: ₱9,474.64
+2025-11-16 22:29:10,041 - __main__ - INFO - Pass 3: Upgraded storage by ₱224.00, Remaining: ₱9,250.64
+2025-11-16 22:29:10,320 - __main__ - INFO - Pass 3: Upgraded ram by ₱249.76, Remaining: ₱9,000.88
+2025-11-16 22:29:10,584 - __main__ - INFO - Pass 3: Upgraded psu by ₱1,118.32, Remaining: ₱7,882.56
+2025-11-16 22:29:10,900 - __main__ - INFO - Pass 3: Upgraded cpu by ₱557.76, Remaining: ₱7,324.80
+2025-11-16 22:29:11,260 - __main__ - INFO - Pass 3: Upgraded motherboard by ₱777.28, Remaining: ₱6,547.52
+2025-11-16 22:29:11,651 - __main__ - INFO - Pass 4: Upgraded case by ₱117.60, Remaining: ₱6,429.92
+2025-11-16 22:29:11,923 - __main__ - INFO - Pass 4: Upgraded storage by ₱168.00, Remaining: ₱6,261.92
+2025-11-16 22:29:12,206 - __main__ - INFO - Pass 4: Upgraded ram by ₱306.88, Remaining: ₱5,955.04
+2025-11-16 22:29:12,564 - __main__ - INFO - Pass 4: Upgraded cpu by ₱626.08, Remaining: ₱5,328.96
+2025-11-16 22:29:12,936 - __main__ - INFO - Pass 4: Upgraded psu by ₱939.12, Remaining: ₱4,389.84
+2025-11-16 22:29:13,281 - __main__ - INFO - Pass 4: Upgraded motherboard by ₱659.12, Remaining: ₱3,730.72
+2025-11-16 22:29:13,608 - __main__ - INFO - Pass 5: Upgraded case by ₱56.00, Remaining: ₱3,674.72
+2025-11-16 22:29:13,873 - __main__ - INFO - Pass 5: Upgraded storage by ₱168.56, Remaining: ₱3,506.16
+2025-11-16 22:29:14,223 - __main__ - INFO - Pass 5: Upgraded ram by ₱338.80, Remaining: ₱3,167.36
+2025-11-16 22:29:14,609 - __main__ - INFO - Pass 5: Upgraded cpu by ₱496.16, Remaining: ₱2,671.20
+2025-11-16 22:29:14,971 - __main__ - INFO - Pass 5: Upgraded psu by ₱743.12, Remaining: ₱1,928.08
+2025-11-16 22:29:15,259 - __main__ - INFO - Pass 5: Upgraded motherboard by ₱580.16, Remaining: ₱1,347.92
+2025-11-16 22:29:15,526 - __main__ - INFO - Pass 6: Upgraded case by ₱141.12, Remaining: ₱1,206.80
+2025-11-16 22:29:15,842 - __main__ - INFO - Pass 6: Upgraded storage by ₱223.44, Remaining: ₱983.36
+2025-11-16 22:29:16,217 - __main__ - INFO - Pass 6: Upgraded ram by ₱224.56, Remaining: ₱758.80
+2025-11-16 22:29:16,576 - __main__ - INFO - Pass 6: Upgraded cpu by ₱598.08, Remaining: ₱160.72
+2025-11-16 22:29:17,132 - __main__ - INFO - Pass 6: Upgraded motherboard by ₱115.92, Remaining: ₱44.80
+2025-11-16 22:29:17,136 - __main__ - INFO - Premade build generated: 6 components, ₱34,955.20 (99.9% utilization)
+2025-11-16 22:29:17,140 - __main__ - INFO - Balanced build generated: 6 components, ₱34,955.20
+2025-11-16 22:29:17,143 - __main__ - INFO - Build generation results: builds=['budget', 'balanced'], balanced_count=6, budget_count=6, premium_count=0, budget_feasible=True
+2025-11-16 22:29:17,163 - __main__ - INFO - Trying balanced build: 6 components
+2025-11-16 22:29:24,566 - __main__ - INFO - Request processed in 35.52s
+2025-11-16 22:29:24,582 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 22:29:24] "POST /generate HTTP/1.1" 200 -
+2025-11-16 22:30:01,010 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 22:30:01] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-16 22:30:02,266 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 22:30:02] "POST /alternatives HTTP/1.1" 200 -
+2025-11-16 23:42:12,859 - __main__ - INFO - Processing request: provide a aesthetic setup for streaming under 40,000 budget... (Thread: 3)
+2025-11-16 23:42:12,859 - __main__ - INFO - Parsed query: {'original_query': 'provide a aesthetic setup for streaming under 40,000 budget', 'component_type': None, 'brand': None, 'model_keywords': ['40', '000'], 'price_constraints': {'min_price': 40000.0, 'max_price': 40000.0}, 'intent': 'build', 'performance_needs': ['streaming'], 'specific_model_detected': False, 'confidence_score': 0.55, 'is_pc_related': True, 'build_intent_detected': True, 'query_context': 'complete_build', 'should_generate_complete_build': True}
+2025-11-16 23:42:12,878 - __main__ - INFO - Generating premade build for ₱30,000 (target: 99% utilization)
+2025-11-16 23:42:19,075 - __main__ - INFO - Redistributing ₱13,717.44 to maximize budget use
+2025-11-16 23:42:19,475 - __main__ - INFO - Upgraded motherboard: +₱1,614.48, Remaining: ₱12,102.96
+2025-11-16 23:42:19,882 - __main__ - INFO - Upgraded storage: +₱159.60, Remaining: ₱11,943.36
+2025-11-16 23:42:20,359 - __main__ - INFO - Upgraded ram: +₱336.00, Remaining: ₱11,607.36
+2025-11-16 23:42:20,359 - __main__ - INFO - Aggressively upgrading components with remaining ₱11,607.36
+2025-11-16 23:42:20,743 - __main__ - INFO - Pass 1: Upgraded storage by ₱546.00, Remaining: ₱11,061.36
+2025-11-16 23:42:21,129 - __main__ - INFO - Pass 1: Upgraded psu by ₱2,000.88, Remaining: ₱9,060.48
+2025-11-16 23:42:21,651 - __main__ - INFO - Pass 1: Upgraded ram by ₱839.44, Remaining: ₱8,221.04
+2025-11-16 23:42:22,041 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱1,847.44, Remaining: ₱6,373.60
+2025-11-16 23:42:22,572 - __main__ - INFO - Pass 1: Upgraded cpu by ₱4,034.80, Remaining: ₱2,338.80
+2025-11-16 23:42:22,979 - __main__ - INFO - Pass 2: Upgraded storage by ₱503.44, Remaining: ₱1,835.36
+2025-11-16 23:42:23,416 - __main__ - INFO - Pass 2: Upgraded ram by ₱728.56, Remaining: ₱1,106.80
+2025-11-16 23:42:23,807 - __main__ - INFO - Pass 2: Upgraded psu by ₱952.56, Remaining: ₱154.24
+2025-11-16 23:42:24,135 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱112.00, Remaining: ₱42.24
+2025-11-16 23:42:24,135 - __main__ - INFO - Premade build generated: 5 components, ₱29,957.76 (99.9% utilization)
+2025-11-16 23:42:24,135 - __main__ - INFO - Budget build generated: 5 components, ₱29,957.76
+2025-11-16 23:42:24,135 - __main__ - INFO - Generating premade build for ₱40,000 (target: 99% utilization)
+2025-11-16 23:42:27,743 - __main__ - INFO - Redistributing ₱16,956.56 to maximize budget use
+2025-11-16 23:42:28,180 - __main__ - INFO - Upgraded storage: +₱336.00, Remaining: ₱16,620.56
+2025-11-16 23:42:28,480 - __main__ - INFO - Upgraded ram: +₱378.56, Remaining: ₱16,242.00
+2025-11-16 23:42:28,481 - __main__ - INFO - Aggressively upgrading components with remaining ₱16,242.00
+2025-11-16 23:42:28,852 - __main__ - INFO - Pass 1: Upgraded case by ₱2,538.48, Remaining: ₱13,703.52
+2025-11-16 23:42:29,305 - __main__ - INFO - Pass 1: Upgraded storage by ₱502.88, Remaining: ₱13,200.64
+2025-11-16 23:42:29,711 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,374.80, Remaining: ₱11,825.84
+2025-11-16 23:42:30,149 - __main__ - INFO - Pass 1: Upgraded ram by ₱684.88, Remaining: ₱11,140.96
+2025-11-16 23:42:30,508 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱1,335.60, Remaining: ₱9,805.36
+2025-11-16 23:42:30,930 - __main__ - INFO - Pass 1: Upgraded cpu by ₱5,376.56, Remaining: ₱4,428.80
+2025-11-16 23:42:31,414 - __main__ - INFO - Pass 2: Upgraded storage by ₱365.12, Remaining: ₱4,063.68
+2025-11-16 23:42:31,852 - __main__ - INFO - Pass 2: Upgraded case by ₱554.96, Remaining: ₱3,508.72
+2025-11-16 23:42:32,336 - __main__ - INFO - Pass 2: Upgraded ram by ₱728.56, Remaining: ₱2,780.16
+2025-11-16 23:42:32,695 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,313.76, Remaining: ₱1,466.40
+2025-11-16 23:42:33,104 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱818.16, Remaining: ₱648.24
+2025-11-16 23:42:33,479 - __main__ - INFO - Pass 2: Upgraded cpu by ₱598.08, Remaining: ₱50.16
+2025-11-16 23:42:35,525 - __main__ - INFO - Premade build generated: 6 components, ₱39,949.84 (99.9% utilization)
+2025-11-16 23:42:35,525 - __main__ - INFO - Balanced build generated: 6 components, ₱39,949.84
+2025-11-16 23:42:35,541 - __main__ - INFO - Generating premade build for ₱45,000 (target: 99% utilization)
+2025-11-16 23:42:39,602 - __main__ - INFO - Redistributing ₱19,581.60 to maximize budget use
+2025-11-16 23:42:40,102 - __main__ - INFO - Upgraded storage: +₱167.44, Remaining: ₱19,414.16
+2025-11-16 23:42:40,415 - __main__ - INFO - Upgraded ram: +₱472.64, Remaining: ₱18,941.52
+2025-11-16 23:42:41,164 - __main__ - INFO - Upgraded psu: +₱559.44, Remaining: ₱18,382.08
+2025-11-16 23:42:41,508 - __main__ - INFO - Upgraded cpu: +₱1,624.56, Remaining: ₱16,757.52
+2025-11-16 23:42:41,524 - __main__ - INFO - Aggressively upgrading components with remaining ₱16,757.52
+2025-11-16 23:42:42,039 - __main__ - INFO - Pass 1: Upgraded case by ₱2,538.48, Remaining: ₱14,219.04
+2025-11-16 23:42:42,352 - __main__ - INFO - Pass 1: Upgraded storage by ₱511.28, Remaining: ₱13,707.76
+2025-11-16 23:42:42,805 - __main__ - INFO - Pass 1: Upgraded ram by ₱728.00, Remaining: ₱12,979.76
+2025-11-16 23:42:43,242 - __main__ - INFO - Pass 1: Upgraded psu by ₱1,400.56, Remaining: ₱11,579.20
+2025-11-16 23:42:43,664 - __main__ - INFO - Pass 1: Upgraded motherboard by ₱1,134.56, Remaining: ₱10,444.64
+2025-11-16 23:42:44,195 - __main__ - INFO - Pass 1: Upgraded cpu by ₱5,320.00, Remaining: ₱5,124.64
+2025-11-16 23:42:44,570 - __main__ - INFO - Pass 2: Upgraded storage by ₱440.16, Remaining: ₱4,684.48
+2025-11-16 23:42:44,960 - __main__ - INFO - Pass 2: Upgraded case by ₱554.96, Remaining: ₱4,129.52
+2025-11-16 23:42:45,539 - __main__ - INFO - Pass 2: Upgraded ram by ₱784.56, Remaining: ₱3,344.96
+2025-11-16 23:42:45,946 - __main__ - INFO - Pass 2: Upgraded psu by ₱1,120.00, Remaining: ₱2,224.96
+2025-11-16 23:42:46,399 - __main__ - INFO - Pass 2: Upgraded motherboard by ₱840.00, Remaining: ₱1,384.96
+2025-11-16 23:42:46,664 - __main__ - INFO - Pass 2: Upgraded cpu by ₱1,116.64, Remaining: ₱268.32
+2025-11-16 23:42:47,039 - __main__ - INFO - Pass 3: Upgraded storage by ₱260.40, Remaining: ₱7.92
+2025-11-16 23:42:47,039 - __main__ - INFO - Premade build generated: 6 components, ₱44,992.08 (100.0% utilization)
+2025-11-16 23:42:47,039 - __main__ - INFO - Premium build generated: 6 components, ₱44,992.08
+2025-11-16 23:42:47,039 - __main__ - INFO - Build generation results: builds=['budget', 'balanced', 'premium'], balanced_count=6, budget_count=5, premium_count=6, budget_feasible=True
+2025-11-16 23:42:47,039 - __main__ - INFO - Trying balanced build: 6 components
+2025-11-16 23:42:57,115 - __main__ - INFO - Request processed in 44.26s
+2025-11-16 23:42:57,115 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:42:57] "POST /generate HTTP/1.1" 200 -
+2025-11-16 23:45:50,912 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:45:50] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-16 23:45:52,096 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:45:52] "POST /alternatives HTTP/1.1" 200 -
+2025-11-16 23:49:00,263 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:49:00] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-16 23:49:02,439 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:49:02] "POST /alternatives HTTP/1.1" 200 -
+2025-11-16 23:49:10,200 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:49:10] "OPTIONS /alternatives HTTP/1.1" 200 -
+2025-11-16 23:49:11,541 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:49:11] "POST /alternatives HTTP/1.1" 200 -
+2025-11-16 23:49:13,118 - werkzeug - INFO - 127.0.0.1 - - [16/Nov/2025 23:49:13] "POST /alternatives HTTP/1.1" 200 -
